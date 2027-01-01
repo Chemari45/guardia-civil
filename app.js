@@ -1,5 +1,5 @@
 'use strict';
-const VERSION=1;
+const VERSION=2;
 const P='gcLaura:';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -469,7 +469,8 @@ guardar('fisicas',l);marcarDia();vistaFisicas()};
 function claveGemini(){return leer('geminiClave','')}
 async function gemini(prompt,archivo){const clave=claveGemini();
 if(!clave)throw new Error('Falta tu clave de Gemini. Pégala en la pestaña IA, abajo. Sin clave, el resto de la app funciona igual.');
-const modelo=leer('geminiModelo','gemini-2.5-flash');
+let modelo=leer('geminiModelo','gemini-3.5-flash-lite');
+if(modelo==='gemini-2.5-flash'||modelo==='gemini-2.5-flash-lite'){modelo='gemini-3.5-flash-lite';guardar('geminiModelo',modelo)}
 const partes=[{text:prompt}];
 if(archivo)partes.push(archivo);
 const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(modelo)+':generateContent',{
