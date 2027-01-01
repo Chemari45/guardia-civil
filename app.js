@@ -1,5 +1,5 @@
 'use strict';
-const VERSION=2;
+const VERSION=3;
 const P='gcLaura:';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -32,12 +32,12 @@ let PREG=[],LENG={ortografia:[],gramatica:[],ingles:[]};
 let progreso=leer('progreso',{});
 let ajustes=leer('ajustes',{letraGrande:false,fechaExamen:'',nombre:'Laura'});
 let seccion='hoy';
-const SECCIONES=[['hoy','📅 Hoy'],['temas','📚 Temas'],['psico','🧩 Psicotécnicos'],['simulacro','📝 Simulacro'],['planilla','🗓️ Planilla'],['fisicas','🏃 Físicas'],['ia','🤖 IA'],['ajustes','⚙️ Ajustes']];
+const SECCIONES=[['hoy','📅 Hoy'],['temas','📚 Temas'],['psico','🧩 Psicotécnicos'],['simulacro','📝 Simulacro'],['pomodoro','🍅 Pomodoro'],['planilla','🗓️ Planilla'],['fisicas','🏃 Físicas'],['ia','🤖 IA'],['ajustes','⚙️ Ajustes']];
 
 function aplicarAjustes(){document.documentElement.classList.toggle('letra-grande',!!ajustes.letraGrande)}
 function pintarTabs(){$('#tabs').innerHTML=SECCIONES.map(([id,n])=>`<button class="tab ${seccion===id?'on':''}" data-sec="${id}">${n}</button>`).join('');
 document.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{seccion=b.dataset.sec;pararRelojes();pintar()});}
-function pintar(){pintarTabs();({hoy:vistaHoy,temas:vistaTemas,psico:vistaPsico,simulacro:vistaSimulacro,planilla:vistaPlanilla,fisicas:vistaFisicas,ia:vistaIA,ajustes:vistaAjustes}[seccion]||vistaHoy)();
+function pintar(){pintarTabs();({hoy:vistaHoy,temas:vistaTemas,psico:vistaPsico,simulacro:vistaSimulacro,pomodoro:vistaPomodoro,planilla:vistaPlanilla,fisicas:vistaFisicas,ia:vistaIA,ajustes:vistaAjustes}[seccion]||vistaHoy)();
 window.scrollTo(0,0)}
 
 let relojes=[];
@@ -72,7 +72,8 @@ $('#main').innerHTML=`
 <div class="kpis">
 <div class="kpi"><b>${venc.length}</b><span>repasos que tocan hoy</span></div>
 <div class="kpi"><b>${fallos.length}</b><span>fallos por repasar</span></div>
-<div class="kpi"><b>${racha()} 🔥</b><span>días seguidos estudiando</span></div>${cuenta}
+<div class="kpi"><b>${racha()} 🔥</b><span>días seguidos estudiando</span></div>
+<div class="kpi"><b>${leer('pomodoros',[]).filter(x=>x.fecha===hoyISO()).length} 🍅</b><span>sesiones Pomodoro hoy</span></div>${cuenta}
 </div>
 <div class="fila">
 <button class="chip" data-min="15">15 minutos</button>
@@ -398,7 +399,6 @@ return[
 function vistaPlanilla(){const hechas=leer('planillaHechas',{});
 const tareas=tareasSemana();const ayer=sumaDias(hoyISO(),-1);
 const pendienteAyer=tareas.find(t=>t.fecha===ayer&&!hechas[t.fecha]);
-let pomoSeg=25*60,pomoTotal=25*60,pomoActivo=false;
 $('#main').innerHTML=`<div class="card"><h2>🗓️ Planilla de esta semana</h2>
 <p class="hint">Marca lo hecho. Lo que no hagas un día no se amontona: solo te recuerdo lo de ayer y el resto sigue su curso.</p>
 ${pendienteAyer?`<div class="resultado info">⏳ De ayer quedó pendiente: ${esc(pendienteAyer.txt)}. Si hoy no cabe, déjalo y sigue con lo de hoy.</div>`:''}
@@ -406,32 +406,157 @@ ${tareas.map(t=>`<label class="tarea ${hechas[t.fecha]?'hecha':''}"><input type=
 <span class="txt"><b>${t.dia} ${fmtFecha(t.fecha)}${t.fecha===hoyISO()?' · HOY':''}</b><br>${esc(t.txt)}</span></label>`).join('')}
 </div>
 <div class="card"><h2>🍅 Pomodoro</h2>
-<p class="hint">Estudia sin móvil hasta que suene. Luego descansa de verdad.</p>
-<div class="fila"><button class="chip pomo-modo on" data-min="25" data-desc="5">25 / 5</button>
-<button class="chip pomo-modo" data-min="50" data-desc="10">50 / 10</button></div>
-<div class="pomo" id="pomo-reloj">25:00</div>
-<button class="grande verde" id="pomo-btn">Empezar</button>
-<button class="grande gris" id="pomo-reset">Reiniciar</button>
-<p class="hint centro" id="pomo-info">Sesiones completadas hoy: ${leer('pomodoros',[]).filter(p=>p.fecha===hoyISO()).length}</p></div>`;
+<p class="hint">Sesiones completadas hoy: ${leer('pomodoros',[]).filter(x=>x.fecha===hoyISO()).length} · ${leer('pomodoros',[]).filter(x=>x.fecha===hoyISO()).reduce((a,x)=>a+(x.minutos||0),0)} minutos de estudio.</p>
+<button class="grande verde" id="plan-pomo">Abrir Pomodoro</button></div>`;
 document.querySelectorAll('[data-fecha]').forEach(c=>c.onchange=()=>{const h=leer('planillaHechas',{});
 h[c.dataset.fecha]=c.checked;guardar('planillaHechas',h);if(c.checked)marcarDia();vistaPlanilla()});
-let descMin=5;
-document.querySelectorAll('.pomo-modo').forEach(b=>b.onclick=()=>{document.querySelectorAll('.pomo-modo').forEach(x=>x.classList.remove('on'));
-b.classList.add('on');pomoTotal=pomoSeg=+b.dataset.min*60;descMin=+b.dataset.desc;$('#pomo-reloj').textContent=mmss(pomoSeg)});
-$('#pomo-btn').onclick=()=>{pomoActivo=!pomoActivo;$('#pomo-btn').textContent=pomoActivo?'Pausar':'Seguir'};
-$('#pomo-reset').onclick=()=>{pomoSeg=pomoTotal;pomoActivo=false;$('#pomo-btn').textContent='Empezar';$('#pomo-reloj').textContent=mmss(pomoSeg)};
-cadaSegundo(()=>{if(!pomoActivo)return;pomoSeg--;const r=$('#pomo-reloj');if(!r)return;
-r.textContent=mmss(pomoSeg);
-if(pomoSeg<=0){pomoActivo=false;pitido();const lista=leer('pomodoros',[]);
-lista.push({fecha:hoyISO(),minutos:pomoTotal/60});guardar('pomodoros',lista);marcarDia();
-r.textContent='¡Hecho!';$('#pomo-btn').textContent='Empezar';
-$('#pomo-info').textContent='Descansa '+descMin+' minutos. Sesiones hoy: '+lista.filter(p=>p.fecha===hoyISO()).length;
-pomoSeg=pomoTotal}});
+$('#plan-pomo').onclick=()=>{seccion='pomodoro';pararRelojes();pintar()};
 }
-function pitido(){try{const ctx=new(window.AudioContext||window.webkitAudioContext)();
+let ctxAudio=null;
+function desbloquearAudio(){try{if(!ctxAudio)ctxAudio=new(window.AudioContext||window.webkitAudioContext)();
+if(ctxAudio.state==='suspended')ctxAudio.resume()}catch(e){}}
+function pitido(){try{desbloquearAudio();const ctx=ctxAudio;if(!ctx)return;
 [0,.35,.7].forEach(t=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;
 o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.25,ctx.currentTime+t);
 o.start(ctx.currentTime+t);o.stop(ctx.currentTime+t+.3)})}catch(e){}}
+
+
+/* ---------- POMODORO ---------- */
+/* Estado global con hora de fin: sigue contando aunque cambie de pestaña
+   dentro de la app, y se guarda en el dispositivo por si la cierra. */
+const POMO_ANILLO=2*Math.PI*104;
+function pomoDefecto(){return{estudio:25,descanso:5,personalizado:false,fase:'estudio',
+estado:'listo',total:25*60,restante:25*60,finEn:0}}
+let pomo=pomoDefecto();
+try{const guardado=JSON.parse(localStorage.getItem(P+'pomodoroEstado')||'null');
+if(guardado&&guardado.estudio>0&&guardado.descanso>0)pomo={...pomoDefecto(),...guardado}}catch(e){}
+function guardarPomo(){try{localStorage.setItem(P+'pomodoroEstado',JSON.stringify(pomo))}catch(e){}}
+function pomoRestante(){return pomo.estado==='corriendo'?Math.max(0,(pomo.finEn-Date.now())/1000):pomo.restante}
+function pomoSesionesHoy(){return leer('pomodoros',[]).filter(x=>x.fecha===hoyISO())}
+function fechaDeTs(ts){const d=new Date(ts);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function marcarDiaFecha(fecha){const dias=leer('diasEstudio',[]);
+if(!dias.includes(fecha)){dias.push(fecha);guardar('diasEstudio',dias)}}
+function avisoPomo(texto){let el=document.getElementById('pomo-aviso');
+if(!el){el=document.createElement('div');el.id='pomo-aviso';el.className='aviso-pomo';
+el.setAttribute('role','status');document.body.appendChild(el);
+el.onclick=()=>{el.classList.remove('ver');seccion='pomodoro';pararRelojes();pintar()}}
+el.textContent=texto;el.classList.add('ver');
+clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('ver'),9000)}
+function completarPomo(){const faseTerminada=pomo.fase;
+const finReal=pomo.finEn||Date.now();
+const tarde=Date.now()-finReal>60000; /* terminó con la app cerrada */
+pitido();if(navigator.vibrate)navigator.vibrate([220,120,220]);
+let mensaje;
+if(faseTerminada==='estudio'){
+const lista=leer('pomodoros',[]);
+lista.push({fecha:fechaDeTs(finReal),minutos:pomo.estudio});
+guardar('pomodoros',lista);marcarDiaFecha(fechaDeTs(finReal));
+pomo.fase='descanso';pomo.total=pomo.descanso*60;pomo.restante=pomo.total;
+if(tarde){pomo.estado='listo';pomo.finEn=0}
+else{pomo.estado='corriendo';pomo.finEn=Date.now()+pomo.total*1000}
+mensaje='🍅 ¡Bloque de estudio hecho! Descansa '+pomo.descanso+' minutos.';
+}else{
+pomo.fase='estudio';pomo.total=pomo.estudio*60;pomo.restante=pomo.total;
+pomo.estado='listo';pomo.finEn=0;
+mensaje='☕ Descanso terminado. Cuando quieras, otro bloque de '+pomo.estudio+' minutos.';
+}
+guardarPomo();
+if(seccion==='pomodoro'){vistaPomodoro();avisoPomo(mensaje)}
+else avisoPomo(mensaje+' Toca para abrir Pomodoro.')}
+function pomoTick(){
+if(pomo.estado==='corriendo'&&pomoRestante()<=0){completarPomo();return}
+const seg=Math.ceil(pomoRestante());
+document.title=pomo.estado==='corriendo'
+?(pomo.fase==='estudio'?'🍅 ':'☕ ')+mmss(seg)+' · Guardia Civil'
+:'Guardia Civil · Estudio';
+const reloj=document.getElementById('pomo-reloj');if(!reloj)return;
+reloj.textContent=mmss(seg);
+const anillo=document.getElementById('pomo-avance');
+if(anillo){const frac=pomo.total>0?1-pomoRestante()/pomo.total:0;
+anillo.style.strokeDashoffset=String(POMO_ANILLO*(1-Math.max(0,Math.min(1,frac))))}}
+setInterval(pomoTick,250);
+function pomoEmpezarPausar(){desbloquearAudio();
+if(pomo.estado==='corriendo'){pomo.restante=pomoRestante();pomo.estado='pausa';pomo.finEn=0}
+else{const queda=pomoRestante();pomo.estado='corriendo';pomo.finEn=Date.now()+queda*1000}
+guardarPomo();vistaPomodoro()}
+function pomoReiniciar(){pomo.total=(pomo.fase==='estudio'?pomo.estudio:pomo.descanso)*60;
+pomo.restante=pomo.total;pomo.estado='listo';pomo.finEn=0;guardarPomo();vistaPomodoro()}
+function pomoSaltarDescanso(){pomo.fase='estudio';pomo.total=pomo.estudio*60;
+pomo.restante=pomo.total;pomo.estado='listo';pomo.finEn=0;guardarPomo();vistaPomodoro()}
+function pomoModo(estudio,descanso,personalizado){
+if((pomo.estado==='corriendo'||pomo.estado==='pausa')&&pomoRestante()<pomo.total
+&&!confirm('Cambiar de modo reinicia el bloque actual. ¿Seguir?'))return;
+pomo={estudio,descanso,personalizado:!!personalizado,fase:'estudio',estado:'listo',
+total:estudio*60,restante:estudio*60,finEn:0};
+guardarPomo();vistaPomodoro()}
+function vistaPomodoro(){
+const hoy=pomoSesionesHoy();
+const minutosHoy=hoy.reduce((a,x)=>a+(x.minutos||0),0);
+const totalSesiones=leer('pomodoros',[]).length;
+const esDescanso=pomo.fase==='descanso';
+const seg=Math.ceil(pomoRestante());
+const frac=pomo.total>0?Math.max(0,Math.min(1,1-pomoRestante()/pomo.total)):0;
+const etiquetaBtn=pomo.estado==='corriendo'?'⏸ Pausar'
+:pomo.estado==='pausa'?'▶ Seguir'
+:esDescanso?'▶ Empezar descanso':'▶ Empezar a estudiar';
+const estadoTxt=pomo.estado==='corriendo'?(esDescanso?'Descansando…':'Estudiando, sin móvil 📵')
+:pomo.estado==='pausa'?'En pausa':'Listo para empezar';
+const modo2525=!pomo.personalizado&&pomo.estudio===25&&pomo.descanso===5;
+const modo5010=!pomo.personalizado&&pomo.estudio===50&&pomo.descanso===10;
+$('#main').innerHTML=`
+<div class="card pomo-hero"><h2>🍅 Pomodoro</h2>
+<p class="hint">Estudia en bloques: concentración hasta que suene y luego descanso de verdad.
+Sigue contando aunque cambies de pestaña dentro de la app.</p>
+<div class="fila">
+<button class="chip ${modo2525?'on':''}" data-pomo-modo="25-5">25 / 5</button>
+<button class="chip ${modo5010?'on':''}" data-pomo-modo="50-10">50 / 10</button>
+<button class="chip ${pomo.personalizado?'on':''}" data-pomo-modo="personal">Personalizado</button>
+</div>
+<div id="pomo-personal" ${pomo.personalizado?'':'hidden'}>
+<div class="pomo-personal">
+<label class="campo">Estudio (minutos)<input id="pomo-estudio" type="number" min="1" max="180" inputmode="numeric" value="${pomo.estudio}"></label>
+<label class="campo">Descanso (minutos)<input id="pomo-descanso" type="number" min="1" max="60" inputmode="numeric" value="${pomo.descanso}"></label>
+</div>
+<button class="grande gris" id="pomo-aplicar">Aplicar tiempos</button>
+</div>
+<div class="pomo-anillo ${esDescanso?'descanso':''}">
+<svg viewBox="0 0 240 240" aria-hidden="true">
+<circle class="fondo" cx="120" cy="120" r="104"></circle>
+<circle class="avance" id="pomo-avance" cx="120" cy="120" r="104"
+stroke-dasharray="${POMO_ANILLO}" stroke-dashoffset="${POMO_ANILLO*(1-frac)}"></circle>
+</svg>
+<div class="pomo-centro">
+<div class="pomo-fase">${esDescanso?'☕ Descanso':'🍅 Estudio'}</div>
+<div class="pomo-reloj" id="pomo-reloj">${mmss(seg)}</div>
+<div class="pomo-estado">${estadoTxt}</div>
+</div></div>
+<button class="grande verde" id="pomo-btn">${etiquetaBtn}</button>
+<div class="fila">
+<button class="chip" id="pomo-reset">↺ Reiniciar bloque</button>
+${esDescanso?'<button class="chip" id="pomo-saltar">Saltar descanso →</button>':''}
+</div>
+<div class="kpis">
+<div class="kpi"><b>${hoy.length}</b><span>sesiones hoy</span></div>
+<div class="kpi"><b>${minutosHoy}</b><span>minutos de estudio hoy</span></div>
+<div class="kpi"><b>${totalSesiones}</b><span>sesiones en total</span></div>
+</div>
+<p class="hint centro">Al terminar el estudio suena, vibra si el móvil lo permite y el descanso empieza solo.</p>
+</div>`;
+document.querySelectorAll('[data-pomo-modo]').forEach(b=>b.onclick=()=>{
+const m=b.dataset.pomoModo;
+if(m==='personal'){const caja=$('#pomo-personal');caja.hidden=!caja.hidden;
+b.classList.toggle('on',!caja.hidden||pomo.personalizado);return}
+const[est,des]=m.split('-').map(Number);pomoModo(est,des,false)});
+const aplicar=$('#pomo-aplicar');
+if(aplicar)aplicar.onclick=()=>{
+const est=Math.max(1,Math.min(180,parseInt($('#pomo-estudio').value)||25));
+const des=Math.max(1,Math.min(60,parseInt($('#pomo-descanso').value)||5));
+pomoModo(est,des,true)};
+$('#pomo-btn').onclick=pomoEmpezarPausar;
+$('#pomo-reset').onclick=pomoReiniciar;
+const saltar=$('#pomo-saltar');if(saltar)saltar.onclick=pomoSaltarDescanso;
+pomoTick();
+}
 
 /* ---------- FÍSICAS ---------- */
 const MINIMAS={carrera:'11:14',circuito:'16,00 s',flexiones:11,natacion:'81 s'};
