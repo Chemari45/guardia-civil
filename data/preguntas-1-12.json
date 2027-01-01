@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "t01-01",
+    "tema": 1,
+    "q": "¿Cuándo fue adoptada la Declaración Universal de Derechos Humanos por la Asamblea General de la ONU?",
+    "opciones": [
+      "El 26 de junio de 1945",
+      "El 4 de noviembre de 1950",
+      "El 10 de diciembre de 1948",
+      "El 16 de diciembre de 1966"
+    ],
+    "correcta": 2,
+    "explicacion": "Se adoptó en París en 1948; por eso el 10 de diciembre es el Día de los Derechos Humanos.",
+    "fuente": "Declaración Universal de Derechos Humanos, Resolución 217 A (III) de la Asamblea General de la ONU"
+  },
+  {
+    "id": "t01-02",
+    "tema": 1,
+    "q": "Según el artículo 1 de la Declaración Universal de Derechos Humanos, todos los seres humanos nacen:",
+    "opciones": [
+      "Libres, pero con derechos según su nacionalidad",
+      "Iguales ante la ley, aunque no en dignidad",
+      "Dotados de derechos solo desde la mayoría de edad",
+      "Libres e iguales en dignidad y derechos"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la frase inicial y fundamento de toda la Declaración.",
+    "fuente": "Declaración Universal de Derechos Humanos, art. 1"
+  },
+  {
+    "id": "t01-03",
+    "tema": 1,
+    "q": "El derecho a la vida, a la libertad y a la seguridad de la persona se recoge en la Declaración Universal en su:",
+    "opciones": [
+      "Artículo 5",
+      "Artículo 3",
+      "Artículo 9",
+      "Artículo 18"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 3 proclama vida, libertad y seguridad personal.",
+    "fuente": "Declaración Universal de Derechos Humanos, art. 3"
+  },
+  {
+    "id": "t01-04",
+    "tema": 1,
+    "q": "«Nadie será sometido a torturas ni a penas o tratos crueles, inhumanos o degradantes» es el contenido del:",
+    "opciones": [
+      "Artículo 5 de la Declaración Universal de Derechos Humanos",
+      "Artículo 3 de la Declaración Universal de Derechos Humanos",
+      "Artículo 10 de la Declaración Universal de Derechos Humanos",
+      "Artículo 13 de la Declaración Universal de Derechos Humanos"
+    ],
+    "correcta": 0,
+    "explicacion": "La prohibición de la tortura está en el art. 5 de la Declaración y en el art. 3 del Convenio Europeo.",
+    "fuente": "Declaración Universal de Derechos Humanos, art. 5"
+  },
+  {
+    "id": "t01-05",
+    "tema": 1,
+    "q": "En el Convenio Europeo de Derechos Humanos, la prohibición de la tortura se regula en:",
+    "opciones": [
+      "El artículo 2, con excepciones en guerra",
+      "El artículo 5, solo para detenidos",
+      "El artículo 3, sin excepciones admisibles",
+      "El artículo 15, como derecho derogable"
+    ],
+    "correcta": 2,
+    "explicacion": "Es un derecho absoluto: no admite excepciones ni derogación.",
+    "fuente": "Convenio Europeo de Derechos Humanos, art. 3"
+  },
+  {
+    "id": "t01-06",
+    "tema": 1,
+    "q": "El derecho a un proceso equitativo (juicio justo) está garantizado en el Convenio Europeo de Derechos Humanos en su:",
+    "opciones": [
+      "Artículo 5",
+      "Artículo 8",
+      "Artículo 6",
+      "Artículo 13"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 6 regula tribunal independiente e imparcial, plazo razonable y presunción de inocencia.",
+    "fuente": "Convenio Europeo de Derechos Humanos, art. 6"
+  },
+  {
+    "id": "t01-07",
+    "tema": 1,
+    "q": "El respeto a la vida privada y familiar, el domicilio y la correspondencia se protege en el Convenio Europeo en su:",
+    "opciones": [
+      "Artículo 9",
+      "Artículo 8",
+      "Artículo 10",
+      "Artículo 11"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 8 protege la vida privada y familiar frente a injerencias no previstas por la ley.",
+    "fuente": "Convenio Europeo de Derechos Humanos, art. 8"
+  },
+  {
+    "id": "t01-08",
+    "tema": 1,
+    "q": "¿Qué órgano jurisdiccional vela por el cumplimiento del Convenio Europeo de Derechos Humanos?",
+    "opciones": [
+      "El Tribunal de Justicia de la Unión Europea, en Luxemburgo",
+      "El Tribunal Europeo de Derechos Humanos, con sede en Estrasburgo",
+      "La Corte Internacional de Justicia, en La Haya",
+      "El Comité de Derechos Humanos de la ONU, en Ginebra"
+    ],
+    "correcta": 1,
+    "explicacion": "El TEDH, del Consejo de Europa, tiene sede en Estrasburgo; el TJUE es de la UE.",
+    "fuente": "Convenio Europeo de Derechos Humanos, art. 19"
+  },
+  {
+    "id": "t01-09",
+    "tema": 1,
+    "q": "El Pacto Internacional de Derechos Civiles y Políticos fue adoptado por la ONU en:",
+    "opciones": [
+      "1966",
+      "1948",
+      "1950",
+      "1978"
+    ],
+    "correcta": 0,
+    "explicacion": "Junto al Pacto de Derechos Económicos, Sociales y Culturales, forma los Pactos de 1966.",
+    "fuente": "Pacto Internacional de Derechos Civiles y Políticos, Resolución 2200 A (XXI) de 1966"
+  },
+  {
+    "id": "t01-10",
+    "tema": 1,
+    "q": "Según el artículo 10.2 de la Constitución española, las normas relativas a los derechos fundamentales se interpretarán de conformidad con:",
+    "opciones": [
+      "La Declaración Universal de Derechos Humanos y los tratados internacionales ratificados por España",
+      "Solo con la jurisprudencia del Tribunal Supremo",
+      "La legislación de la Unión Europea exclusivamente",
+      "Los tratados firmados, aunque no estén ratificados"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 10.2 CE impone esa interpretación conforme con tratados ratificados.",
+    "fuente": "Constitución española, art. 10.2"
+  },
+  {
+    "id": "t02-01",
+    "tema": 2,
+    "q": "El objeto de la Ley Orgánica 3/2007, según su artículo 1, es hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en desarrollo de los artículos constitucionales:",
+    "opciones": [
+      "14 y 9.2",
+      "14 y 15",
+      "9.1 y 10.1",
+      "14 y 23"
+    ],
+    "correcta": 0,
+    "explicacion": "Desarrolla la igualdad del art. 14 y el mandato promocional del art. 9.2 CE.",
+    "fuente": "Ley Orgánica 3/2007, art. 1.1"
+  },
+  {
+    "id": "t02-02",
+    "tema": 2,
+    "q": "Constituye discriminación directa por razón de sexo, según la LO 3/2007:",
+    "opciones": [
+      "La situación en que una persona es tratada de manera menos favorable que otra en situación comparable por razón de su sexo",
+      "Una norma aparentemente neutra que perjudica a un sexo sin justificación objetiva",
+      "Solo el acoso sexual en el trabajo",
+      "Toda diferencia de trato, aunque esté justificada por un fin legítimo"
+    ],
+    "correcta": 0,
+    "explicacion": "La discriminación directa es trato menos favorable por razón de sexo; la indirecta es la norma neutra con impacto adverso.",
+    "fuente": "Ley Orgánica 3/2007, art. 6.1"
+  },
+  {
+    "id": "t02-03",
+    "tema": 2,
+    "q": "Una disposición aparentemente neutra que pone a personas de un sexo en desventaja particular respecto a las del otro, salvo justificación objetiva y medios adecuados y necesarios, es:",
+    "opciones": [
+      "Discriminación directa",
+      "Discriminación indirecta",
+      "Acción positiva",
+      "Acoso por razón de sexo"
+    ],
+    "correcta": 1,
+    "explicacion": "Esa es la definición legal de discriminación indirecta.",
+    "fuente": "Ley Orgánica 3/2007, art. 6.2"
+  },
+  {
+    "id": "t02-04",
+    "tema": 2,
+    "q": "El acoso sexual y el acoso por razón de sexo, según la LO 3/2007:",
+    "opciones": [
+      "Solo son discriminatorios si hay contacto físico",
+      "Son faltas administrativas, pero no discriminación",
+      "Se consideran en todo caso discriminatorios",
+      "Solo se consideran discriminatorios en el ámbito laboral"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 7.3 dice que se consideran en todo caso discriminatorios.",
+    "fuente": "Ley Orgánica 3/2007, art. 7.3"
+  },
+  {
+    "id": "t02-05",
+    "tema": 2,
+    "q": "Todo trato desfavorable a una mujer relacionado con el embarazo o la maternidad constituye, según la LO 3/2007:",
+    "opciones": [
+      "Discriminación indirecta",
+      "Una diferencia justificada si lo exige la empresa",
+      "Acoso por razón de sexo",
+      "Discriminación directa por razón de sexo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 8 lo califica expresamente de discriminación directa.",
+    "fuente": "Ley Orgánica 3/2007, art. 8"
+  },
+  {
+    "id": "t02-06",
+    "tema": 2,
+    "q": "Las acciones positivas previstas en el artículo 11 de la LO 3/2007 deben ser:",
+    "opciones": [
+      "Razonables y proporcionadas en relación con el objetivo perseguido",
+      "Permanentes e ilimitadas",
+      "Aplicables solo en el empleo público",
+      "Aprobadas siempre por ley orgánica"
+    ],
+    "correcta": 0,
+    "explicacion": "Deben corregir desigualdad de hecho de forma razonable y proporcionada.",
+    "fuente": "Ley Orgánica 3/2007, art. 11.1"
+  },
+  {
+    "id": "t02-07",
+    "tema": 2,
+    "q": "El principio de transversalidad de la igualdad de trato entre mujeres y hombres, que informará la actuación de todos los Poderes Públicos, se recoge en la LO 3/2007 en su:",
+    "opciones": [
+      "Artículo 3",
+      "Artículo 20",
+      "Artículo 15",
+      "Artículo 51"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 15 impone la transversalidad en políticas públicas.",
+    "fuente": "Ley Orgánica 3/2007, art. 15"
+  },
+  {
+    "id": "t02-08",
+    "tema": 2,
+    "q": "Según el artículo 14 de la Constitución, los españoles son iguales ante la ley sin que pueda prevalecer discriminación alguna por razón de:",
+    "opciones": [
+      "Nacimiento, sexo y religión únicamente",
+      "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social",
+      "Sexo, edad y discapacidad únicamente",
+      "Opinión política exclusivamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Es la enumeración abierta del art. 14 CE.",
+    "fuente": "Constitución española, art. 14"
+  },
+  {
+    "id": "t02-09",
+    "tema": 2,
+    "q": "Están obligadas a elaborar y aplicar un plan de igualdad, según el artículo 45.2 de la LO 3/2007, las empresas de:",
+    "opciones": [
+      "Cincuenta o más trabajadores",
+      "Veinticinco o más trabajadores",
+      "Cien o más trabajadores",
+      "Diez o más trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "El umbral vigente es de 50 o más personas trabajadoras.",
+    "fuente": "Ley Orgánica 3/2007, art. 45.2"
+  },
+  {
+    "id": "t02-10",
+    "tema": 2,
+    "q": "La inversión de la carga de la prueba en procedimientos sobre discriminación por razón de sexo (art. 13 LO 3/2007) significa que:",
+    "opciones": [
+      "La parte actora nunca debe aportar ningún indicio",
+      "El juez debe presumir siempre la discriminación",
+      "Solo se aplica en procesos penales",
+      "Aportados indicios fundados por la parte actora, corresponde a la demandada probar la ausencia de discriminación"
+    ],
+    "correcta": 3,
+    "explicacion": "Exige indicios fundados; después prueba la parte demandada. No se aplica a procesos penales.",
+    "fuente": "Ley Orgánica 3/2007, art. 13.1"
+  },
+  {
+    "id": "t03-01",
+    "tema": 3,
+    "q": "El objeto de la Ley 31/1995 de Prevención de Riesgos Laborales es, según su artículo 2:",
+    "opciones": [
+      "Regular solo las sanciones por accidentes laborales",
+      "Promover la seguridad y la salud de los trabajadores mediante medidas y actividades necesarias para prevenir riesgos derivados del trabajo",
+      "Regular el contrato de trabajo y el salario",
+      "Crear la Inspección de Trabajo"
+    ],
+    "correcta": 1,
+    "explicacion": "Su finalidad es preventiva: seguridad y salud en el trabajo.",
+    "fuente": "Ley 31/1995, art. 2.1"
+  },
+  {
+    "id": "t03-02",
+    "tema": 3,
+    "q": "Según el artículo 4 de la Ley 31/1995, se entiende por «riesgo laboral»:",
+    "opciones": [
+      "El daño ya producido por el trabajo",
+      "Solo el riesgo de accidente mortal",
+      "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo",
+      "Cualquier enfermedad común del trabajador"
+    ],
+    "correcta": 2,
+    "explicacion": "Riesgo es posibilidad de daño; daño es la lesión ya producida.",
+    "fuente": "Ley 31/1995, art. 4.2"
+  },
+  {
+    "id": "t03-03",
+    "tema": 3,
+    "q": "El derecho de los trabajadores a una protección eficaz en materia de seguridad y salud en el trabajo, con el correlativo deber del empresario, se reconoce en la Ley 31/1995 en su:",
+    "opciones": [
+      "Artículo 4",
+      "Artículo 33",
+      "Artículo 14",
+      "Artículo 42"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 14 es la norma general del deber empresarial de protección.",
+    "fuente": "Ley 31/1995, art. 14.1"
+  },
+  {
+    "id": "t03-04",
+    "tema": 3,
+    "q": "Entre los principios de la acción preventiva del artículo 15 de la Ley 31/1995 está:",
+    "opciones": [
+      "Anteponer la protección individual a la colectiva",
+      "Trasladar el coste de las medidas al trabajador",
+      "Evaluar solo los riesgos que ya han causado daño",
+      "Evitar los riesgos y evaluar los que no se puedan evitar"
+    ],
+    "correcta": 3,
+    "explicacion": "También: combatir en origen, adaptar el trabajo a la persona y anteponer protección colectiva a la individual.",
+    "fuente": "Ley 31/1995, art. 15.1"
+  },
+  {
+    "id": "t03-05",
+    "tema": 3,
+    "q": "La prevención debe integrarse en el sistema general de gestión de la empresa a través de:",
+    "opciones": [
+      "Un plan de prevención de riesgos laborales",
+      "Un plan de igualdad",
+      "El convenio colectivo únicamente",
+      "La memoria anual de cuentas"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 16 exige plan de prevención, evaluación de riesgos y planificación preventiva.",
+    "fuente": "Ley 31/1995, art. 16.1"
+  },
+  {
+    "id": "t03-06",
+    "tema": 3,
+    "q": "Según el artículo 17 de la Ley 31/1995, los equipos de protección individual deben proporcionarse cuando:",
+    "opciones": [
+      "El trabajador lo solicite por comodidad",
+      "Siempre, sustituyendo a la protección colectiva",
+      "Solo en empresas de más de 50 trabajadores",
+      "Los riesgos no se puedan evitar o limitarse suficientemente por medios técnicos de protección colectiva o medidas organizativas"
+    ],
+    "correcta": 3,
+    "explicacion": "El EPI es subsidiario de la protección colectiva.",
+    "fuente": "Ley 31/1995, art. 17.2"
+  },
+  {
+    "id": "t03-07",
+    "tema": 3,
+    "q": "La formación en prevención de riesgos del artículo 19 de la Ley 31/1995 debe impartirse, como regla general:",
+    "opciones": [
+      "Siempre fuera de jornada y sin compensación",
+      "Solo a los delegados de prevención",
+      "Únicamente al firmar el contrato",
+      "Dentro de la jornada de trabajo o, si no es posible, en otras horas con descuento del tiempo invertido"
+    ],
+    "correcta": 3,
+    "explicacion": "Debe ser teórica y práctica, suficiente y adecuada, en jornada si es posible.",
+    "fuente": "Ley 31/1995, art. 19.2"
+  },
+  {
+    "id": "t03-08",
+    "tema": 3,
+    "q": "Ante un riesgo grave e inminente, el artículo 21 de la Ley 31/1995 permite al trabajador:",
+    "opciones": [
+      "Exigir un aumento salarial",
+      "Interrumpir su actividad y abandonar el lugar de trabajo si es necesario",
+      "Negarse a cualquier tarea futura",
+      "Abandonar la empresa definitivamente sin aviso"
+    ],
+    "correcta": 1,
+    "explicacion": "No puede sufrir perjuicio por ello, salvo mala fe o negligencia grave.",
+    "fuente": "Ley 31/1995, art. 21.2"
+  },
+  {
+    "id": "t03-09",
+    "tema": 3,
+    "q": "La vigilancia de la salud del artículo 22 de la Ley 31/1995 es, como regla general:",
+    "opciones": [
+      "Obligatoria siempre y sin excepciones",
+      "Voluntaria para el trabajador, requiriendo su consentimiento, con excepciones legales",
+      "Voluntaria para el empresario",
+      "Solo para trabajadores menores"
+    ],
+    "correcta": 1,
+    "explicacion": "Excepciones: evaluación de efectos, riesgo para sí o terceros, o disposición legal.",
+    "fuente": "Ley 31/1995, art. 22.1"
+  },
+  {
+    "id": "t03-10",
+    "tema": 3,
+    "q": "El Comité de Seguridad y Salud, órgano paritario y colegiado de participación, debe constituirse en empresas o centros de trabajo con:",
+    "opciones": [
+      "10 o más trabajadores",
+      "50 o más trabajadores",
+      "25 o más trabajadores",
+      "100 o más trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Se constituye a partir de 50 trabajadores.",
+    "fuente": "Ley 31/1995, art. 38.2"
+  },
+  {
+    "id": "t04-01",
+    "tema": 4,
+    "q": "España se constituye en un Estado social y democrático de Derecho que propugna como valores superiores de su ordenamiento jurídico:",
+    "opciones": [
+      "La libertad, la seguridad, la igualdad y la unidad",
+      "La justicia, la solidaridad, la libertad y la monarquía",
+      "La igualdad, el pluralismo político y la propiedad privada",
+      "La libertad, la justicia, la igualdad y el pluralismo político"
+    ],
+    "correcta": 3,
+    "explicacion": "Son los cuatro valores del art. 1.1 CE.",
+    "fuente": "Constitución española, art. 1.1"
+  },
+  {
+    "id": "t04-02",
+    "tema": 4,
+    "q": "La forma política del Estado español es, según el artículo 1.3 de la Constitución:",
+    "opciones": [
+      "La República parlamentaria",
+      "La Monarquía constitucional absoluta",
+      "La Monarquía parlamentaria",
+      "El Estado federal"
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 1.3 CE: Monarquía parlamentaria.",
+    "fuente": "Constitución española, art. 1.3"
+  },
+  {
+    "id": "t04-03",
+    "tema": 4,
+    "q": "El artículo 9.3 de la Constitución garantiza, entre otros principios:",
+    "opciones": [
+      "La retroactividad de toda norma sancionadora",
+      "La irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+      "La jerarquía de la costumbre sobre la ley",
+      "La arbitrariedad de los poderes públicos"
+    ],
+    "correcta": 1,
+    "explicacion": "También legalidad, jerarquía normativa, publicidad, seguridad jurídica y responsabilidad.",
+    "fuente": "Constitución española, art. 9.3"
+  },
+  {
+    "id": "t04-04",
+    "tema": 4,
+    "q": "La detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, el detenido deberá ser puesto en libertad o a disposición judicial en el plazo máximo de:",
+    "opciones": [
+      "24 horas",
+      "48 horas",
+      "5 días",
+      "72 horas"
+    ],
+    "correcta": 3,
+    "explicacion": "Es el plazo máximo constitucional del art. 17.2.",
+    "fuente": "Constitución española, art. 17.2"
+  },
+  {
+    "id": "t04-05",
+    "tema": 4,
+    "q": "Según el artículo 18.2 de la Constitución, el domicilio es inviolable y ninguna entrada o registro podrá hacerse en él sin:",
+    "opciones": [
+      "Autorización del Ministerio Fiscal en todo caso",
+      "Consentimiento del titular o resolución judicial, salvo en caso de flagrante delito",
+      "Orden verbal de la autoridad policial",
+      "Consentimiento de un vecino"
+    ],
+    "correcta": 1,
+    "explicacion": "Solo consentimiento, resolución judicial o flagrante delito.",
+    "fuente": "Constitución española, art. 18.2"
+  },
+  {
+    "id": "t04-06",
+    "tema": 4,
+    "q": "El Defensor del Pueblo, alto comisionado de las Cortes Generales para la defensa de los derechos del Título I, se regula en la Constitución en su:",
+    "opciones": [
+      "Artículo 53",
+      "Artículo 56",
+      "Artículo 162",
+      "Artículo 54"
+    ],
+    "correcta": 3,
+    "explicacion": "Es designado por las Cortes Generales.",
+    "fuente": "Constitución española, art. 54"
+  },
+  {
+    "id": "t04-07",
+    "tema": 4,
+    "q": "Son leyes orgánicas, según el artículo 81 de la Constitución, las relativas a:",
+    "opciones": [
+      "Cualquier materia tributaria",
+      "Solo los Presupuestos Generales del Estado",
+      "Las que apruebe el Senado por mayoría simple",
+      "El desarrollo de los derechos fundamentales y libertades públicas, los Estatutos de Autonomía y el régimen electoral general"
+    ],
+    "correcta": 3,
+    "explicacion": "Su aprobación exige mayoría absoluta del Congreso en votación final.",
+    "fuente": "Constitución española, art. 81.1"
+  },
+  {
+    "id": "t04-08",
+    "tema": 4,
+    "q": "En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de:",
+    "opciones": [
+      "Decretos legislativos",
+      "Decretos-leyes",
+      "Leyes orgánicas",
+      "Órdenes ministeriales con rango de ley"
+    ],
+    "correcta": 1,
+    "explicacion": "No pueden afectar a instituciones básicas, derechos del Título I, régimen autonómico ni derecho electoral.",
+    "fuente": "Constitución española, art. 86.1"
+  },
+  {
+    "id": "t04-09",
+    "tema": 4,
+    "q": "Las Fuerzas y Cuerpos de Seguridad, bajo la dependencia del Gobierno, tendrán como misión, según el artículo 104 de la Constitución:",
+    "opciones": [
+      "Defender la integridad territorial frente a agresiones exteriores",
+      "Administrar justicia en nombre del Rey",
+      "Dirigir la política interior y exterior",
+      "Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana"
+    ],
+    "correcta": 3,
+    "explicacion": "Esa misión del art. 104 CE es clave para la Guardia Civil como FCS.",
+    "fuente": "Constitución española, art. 104.1"
+  },
+  {
+    "id": "t04-10",
+    "tema": 4,
+    "q": "El Tribunal Constitucional se compone de:",
+    "opciones": [
+      "12 miembros nombrados por el Rey",
+      "9 miembros nombrados por el Rey",
+      "12 miembros nombrados por el Gobierno",
+      "15 miembros nombrados por las Cortes"
+    ],
+    "correcta": 0,
+    "explicacion": "4 a propuesta del Congreso, 4 del Senado, 2 del Gobierno y 2 del CGPJ.",
+    "fuente": "Constitución española, art. 159.1"
+  },
+  {
+    "id": "t05-01",
+    "tema": 5,
+    "q": "Los valores en los que se fundamenta la Unión Europea, según el artículo 2 del Tratado de la Unión Europea, incluyen:",
+    "opciones": [
+      "Solo libertad de mercado y competencia",
+      "Unidad monetaria y defensa común exclusivamente",
+      "Soberanía nacional y pluralismo político únicamente",
+      "Respeto de la dignidad humana, libertad, democracia, igualdad, Estado de Derecho y respeto de los derechos humanos"
+    ],
+    "correcta": 3,
+    "explicacion": "Son valores comunes a los Estados miembros.",
+    "fuente": "Tratado de la Unión Europea, art. 2"
+  },
+  {
+    "id": "t05-02",
+    "tema": 5,
+    "q": "El principio por el que la Unión actúa solo si los objetivos no pueden ser alcanzados suficientemente por los Estados miembros y pueden lograrse mejor a nivel de la Unión es:",
+    "opciones": [
+      "El principio de proporcionalidad",
+      "El principio de primacía",
+      "El principio de atribución",
+      "El principio de subsidiariedad"
+    ],
+    "correcta": 3,
+    "explicacion": "Subsidiariedad y proporcionalidad están en el art. 5 TUE.",
+    "fuente": "Tratado de la Unión Europea, art. 5.3"
+  },
+  {
+    "id": "t05-03",
+    "tema": 5,
+    "q": "Según el artículo 288 del Tratado de Funcionamiento de la UE, el reglamento:",
+    "opciones": [
+      "Obliga solo en cuanto al resultado y requiere transposición",
+      "Solo obliga a sus destinatarios designados",
+      "Tendrá alcance general, será obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro",
+      "Es una recomendación no vinculante"
+    ],
+    "correcta": 2,
+    "explicacion": "La directiva obliga en el resultado y requiere transposición; el reglamento es directamente aplicable.",
+    "fuente": "Tratado de Funcionamiento de la Unión Europea, art. 288"
+  },
+  {
+    "id": "t05-04",
+    "tema": 5,
+    "q": "La institución de la UE que representa a los ciudadanos de la Unión y es elegida por sufragio universal directo es:",
+    "opciones": [
+      "El Parlamento Europeo",
+      "El Consejo Europeo",
+      "La Comisión Europea",
+      "El Consejo de la Unión Europea"
+    ],
+    "correcta": 0,
+    "explicacion": "El Consejo representa a los Estados; el Parlamento, a los ciudadanos.",
+    "fuente": "Tratado de la Unión Europea, art. 14"
+  },
+  {
+    "id": "t05-05",
+    "tema": 5,
+    "q": "El Consejo Europeo, según el artículo 15 del TUE:",
+    "opciones": [
+      "Aprueba las leyes de la UE junto al Parlamento",
+      "Ejecuta el presupuesto de la UE",
+      "Dará a la Unión los impulsos necesarios y definirá sus orientaciones y prioridades políticas generales, sin ejercer función legislativa",
+      "Representa a la UE ante el Tribunal de Justicia"
+    ],
+    "correcta": 2,
+    "explicacion": "No ejerce función legislativa; da orientación política.",
+    "fuente": "Tratado de la Unión Europea, art. 15.1"
+  },
+  {
+    "id": "t05-06",
+    "tema": 5,
+    "q": "La Comisión Europea, según el artículo 17 del TUE, entre otras funciones:",
+    "opciones": [
+      "Promoverá el interés general de la Unión, velará por la aplicación de los Tratados y ejecutará el presupuesto",
+      "Representa a los jefes de Estado o de Gobierno",
+      "Dicta sentencias sobre interpretación de los Tratados",
+      "Fija los tipos de interés del euro"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el ejecutivo y guardiana de los Tratados; el BCE fija la política monetaria del euro.",
+    "fuente": "Tratado de la Unión Europea, art. 17.1"
+  },
+  {
+    "id": "t05-07",
+    "tema": 5,
+    "q": "La libre circulación de trabajadores dentro de la Unión se garantiza en el TFUE en su:",
+    "opciones": [
+      "Artículo 45",
+      "Artículo 26",
+      "Artículo 56",
+      "Artículo 63"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 45 TFUE; el 56 es servicios y el 63 capitales.",
+    "fuente": "Tratado de Funcionamiento de la Unión Europea, art. 45"
+  },
+  {
+    "id": "t05-08",
+    "tema": 5,
+    "q": "El mercado interior implicará un espacio sin fronteras interiores en el que la libre circulación de mercancías, personas, servicios y capitales estará garantizada según:",
+    "opciones": [
+      "El artículo 2 del TUE",
+      "El artículo 288 del TFUE",
+      "El artículo 101 del TFUE",
+      "El artículo 26 del TFUE"
+    ],
+    "correcta": 3,
+    "explicacion": "Son las cuatro libertades del mercado interior.",
+    "fuente": "Tratado de Funcionamiento de la Unión Europea, art. 26.2"
+  },
+  {
+    "id": "t05-09",
+    "tema": 5,
+    "q": "Cuando un órgano jurisdiccional nacional tenga dudas sobre la interpretación del Derecho de la UE, puede plantear ante el Tribunal de Justicia:",
+    "opciones": [
+      "Un recurso por incumplimiento",
+      "Una cuestión prejudicial",
+      "Un recurso de anulación",
+      "Una acción de responsabilidad extracontractual"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 267 TFUE: cuestión prejudicial de interpretación o validez.",
+    "fuente": "Tratado de Funcionamiento de la Unión Europea, art. 267"
+  },
+  {
+    "id": "t05-10",
+    "tema": 5,
+    "q": "La ciudadanía de la Unión, según el artículo 20 del TFUE:",
+    "opciones": [
+      "Sustituye a la ciudadanía nacional",
+      "Se añade a la ciudadanía nacional sin sustituirla",
+      "Solo la tienen quienes residen en otro Estado miembro",
+      "La concede la Comisión Europea"
+    ],
+    "correcta": 1,
+    "explicacion": "Es ciudadano de la Unión toda persona que ostente la nacionalidad de un Estado miembro.",
+    "fuente": "Tratado de Funcionamiento de la Unión Europea, art. 20.1"
+  },
+  {
+    "id": "t06-01",
+    "tema": 6,
+    "q": "Son órganos principales de las Naciones Unidas, según el artículo 7 de la Carta:",
+    "opciones": [
+      "Asamblea General, Consejo de Europa y Comisión Europea",
+      "Consejo de Seguridad, OTAN y FMI",
+      "Asamblea General, Tribunal Europeo de Derechos Humanos y UNESCO",
+      "Asamblea General, Consejo de Seguridad, Consejo Económico y Social, Consejo de Administración Fiduciaria, Corte Internacional de Justicia y Secretaría"
+    ],
+    "correcta": 3,
+    "explicacion": "Son los seis órganos principales enumerados en la Carta.",
+    "fuente": "Carta de las Naciones Unidas, art. 7.1"
+  },
+  {
+    "id": "t06-02",
+    "tema": 6,
+    "q": "El Consejo de Seguridad de la ONU se compone de:",
+    "opciones": [
+      "15 miembros, de los cuales 5 son permanentes",
+      "10 miembros, de los cuales 5 son permanentes",
+      "15 miembros, todos permanentes",
+      "27 miembros, uno por cada Estado de la UE"
+    ],
+    "correcta": 0,
+    "explicacion": "Permanentes: China, Francia, Rusia, Reino Unido y Estados Unidos.",
+    "fuente": "Carta de las Naciones Unidas, art. 23.1"
+  },
+  {
+    "id": "t06-03",
+    "tema": 6,
+    "q": "La responsabilidad primordial de mantener la paz y la seguridad internacionales corresponde, según la Carta de la ONU, a:",
+    "opciones": [
+      "La Asamblea General",
+      "La Secretaría General",
+      "El Consejo de Seguridad",
+      "La Corte Internacional de Justicia"
+    ],
+    "correcta": 2,
+    "explicacion": "Los miembros le confieren esa responsabilidad en el art. 24.",
+    "fuente": "Carta de las Naciones Unidas, art. 24.1"
+  },
+  {
+    "id": "t06-04",
+    "tema": 6,
+    "q": "El artículo 5 del Tratado del Atlántico Norte (OTAN) establece que un ataque armado contra uno o varios aliados en Europa o América del Norte se considerará:",
+    "opciones": [
+      "Un ataque dirigido contra todas las Partes",
+      "Un asunto interno de ese aliado",
+      "Motivo solo de consulta diplomática sin ayuda",
+      "Competencia exclusiva de la ONU"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la cláusula de defensa colectiva de la OTAN.",
+    "fuente": "Tratado del Atlántico Norte, art. 5"
+  },
+  {
+    "id": "t06-05",
+    "tema": 6,
+    "q": "La Corte Internacional de Justicia, órgano judicial principal de la ONU, tiene su sede en:",
+    "opciones": [
+      "Estrasburgo",
+      "Nueva York",
+      "Ginebra",
+      "La Haya"
+    ],
+    "correcta": 3,
+    "explicacion": "Estrasburgo es el TEDH; La Haya acoge la CIJ.",
+    "fuente": "Carta de las Naciones Unidas, art. 92; Estatuto de la Corte Internacional de Justicia, art. 22"
+  },
+  {
+    "id": "t06-06",
+    "tema": 6,
+    "q": "El Consejo de Europa es:",
+    "opciones": [
+      "Una institución de la Unión Europea",
+      "El órgano legislativo de la UE",
+      "Una organización internacional distinta de la Unión Europea, defensora de los derechos humanos, la democracia y el Estado de Derecho",
+      "Una agencia de la ONU"
+    ],
+    "correcta": 2,
+    "explicacion": "No confundir Consejo de Europa, Consejo Europeo y Consejo de la UE.",
+    "fuente": "Estatuto del Consejo de Europa, art. 1"
+  },
+  {
+    "id": "t06-07",
+    "tema": 6,
+    "q": "La Organización Internacional del Trabajo (OIT) es:",
+    "opciones": [
+      "Un organismo especializado de la ONU dedicado al mundo del trabajo",
+      "Una institución de la Unión Europea",
+      "Una organización militar",
+      "El tribunal laboral internacional"
+    ],
+    "correcta": 0,
+    "explicacion": "Es agencia especializada de Naciones Unidas.",
+    "fuente": "Carta de las Naciones Unidas, art. 57; Constitución de la OIT, art. 1"
+  },
+  {
+    "id": "t06-08",
+    "tema": 6,
+    "q": "Según el Estatuto de Roma, la Corte Penal Internacional tiene competencia sobre:",
+    "opciones": [
+      "Cualquier delito común transnacional",
+      "Solo delitos de terrorismo",
+      "Genocidio, crímenes de lesa humanidad, crímenes de guerra y crimen de agresión",
+      "Delitos económicos internacionales"
+    ],
+    "correcta": 2,
+    "explicacion": "Son los cuatro crímenes del art. 5 del Estatuto de Roma.",
+    "fuente": "Estatuto de Roma de la Corte Penal Internacional, art. 5"
+  },
+  {
+    "id": "t06-09",
+    "tema": 6,
+    "q": "La Organización Mundial de la Salud (OMS) es:",
+    "opciones": [
+      "Una institución de la UE",
+      "Una ONG sin relación con la ONU",
+      "Un organismo especializado de las Naciones Unidas en materia de salud",
+      "El ministerio de sanidad mundial con poder legislativo"
+    ],
+    "correcta": 2,
+    "explicacion": "Forma parte del sistema de Naciones Unidas.",
+    "fuente": "Constitución de la Organización Mundial de la Salud, art. 1"
+  },
+  {
+    "id": "t06-10",
+    "tema": 6,
+    "q": "INTERPOL es:",
+    "opciones": [
+      "La policía de la Unión Europea con agentes propios de detención",
+      "Una agencia de la ONU",
+      "El servicio secreto de la OTAN",
+      "La Organización Internacional de Policía Criminal, que facilita la cooperación policial entre países"
+    ],
+    "correcta": 3,
+    "explicacion": "Facilita cooperación e intercambio de información; no es una policía supranacional que detenga. Europol es de la UE.",
+    "fuente": "Constitución de INTERPOL, art. 2"
+  },
+  {
+    "id": "t07-01",
+    "tema": 7,
+    "q": "Las fuentes del ordenamiento jurídico español, según el artículo 1 del Código Civil, son:",
+    "opciones": [
+      "La ley, la jurisprudencia y la doctrina",
+      "La ley, la costumbre y los principios generales del Derecho",
+      "La Constitución, los tratados y los reglamentos únicamente",
+      "La ley y el convenio colectivo"
+    ],
+    "correcta": 1,
+    "explicacion": "La jurisprudencia complementa, pero no se enumera como fuente en el art. 1.1.",
+    "fuente": "Código Civil, art. 1.1"
+  },
+  {
+    "id": "t07-02",
+    "tema": 7,
+    "q": "Las leyes entrarán en vigor, si en ellas no se dispone otra cosa, a los:",
+    "opciones": [
+      "Diez días de su aprobación",
+      "Treinta días de su publicación",
+      "Veinte días de su completa publicación en el Boletín Oficial del Estado",
+      "Cinco días de su promulgación"
+    ],
+    "correcta": 2,
+    "explicacion": "Es el plazo general de vacatio legis del art. 2.1 CC.",
+    "fuente": "Código Civil, art. 2.1"
+  },
+  {
+    "id": "t07-03",
+    "tema": 7,
+    "q": "La ignorancia de las leyes, según el artículo 6.1 del Código Civil:",
+    "opciones": [
+      "No excusa de su cumplimiento",
+      "Excusa siempre de su cumplimiento",
+      "Solo excusa a los extranjeros",
+      "Excusa si la ley no se ha publicado en prensa"
+    ],
+    "correcta": 0,
+    "explicacion": "Nadie puede alegar desconocimiento para incumplir.",
+    "fuente": "Código Civil, art. 6.1"
+  },
+  {
+    "id": "t07-04",
+    "tema": 7,
+    "q": "El nacimiento determina la personalidad, pero el concebido se tiene por nacido para todos los efectos que le sean favorables, según el Código Civil en su:",
+    "opciones": [
+      "Artículo 30",
+      "Artículo 29",
+      "Artículo 32",
+      "Artículo 35"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 30 exige nacimiento con vida y entero desprendimiento del seno materno.",
+    "fuente": "Código Civil, art. 29"
+  },
+  {
+    "id": "t07-05",
+    "tema": 7,
+    "q": "La personalidad civil se extingue, según el artículo 32 del Código Civil:",
+    "opciones": [
+      "Por la muerte de las personas",
+      "Por la declaración de ausencia",
+      "Por la incapacitación",
+      "Por cumplir la mayoría de edad"
+    ],
+    "correcta": 0,
+    "explicacion": "La muerte extingue la personalidad civil.",
+    "fuente": "Código Civil, art. 32"
+  },
+  {
+    "id": "t07-06",
+    "tema": 7,
+    "q": "La mayor edad empieza a los dieciocho años cumplidos, según el Código Civil en su:",
+    "opciones": [
+      "Artículo 315",
+      "Artículo 322",
+      "Artículo 12 de la Constitución y 322 del Código Civil únicamente",
+      "Artículo 199"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 315 CC fija los 18; el 322 regula la capacidad del mayor de edad.",
+    "fuente": "Código Civil, art. 315"
+  },
+  {
+    "id": "t07-07",
+    "tema": 7,
+    "q": "Son elementos esenciales del contrato, según el artículo 1261 del Código Civil:",
+    "opciones": [
+      "Forma escrita, precio y plazo",
+      "Consentimiento, forma pública e inscripción registral",
+      "Consentimiento de los contratantes, objeto cierto y causa de la obligación",
+      "Objeto, precio y entrega de la cosa"
+    ],
+    "correcta": 2,
+    "explicacion": "Sin consentimiento, objeto o causa no hay contrato.",
+    "fuente": "Código Civil, art. 1261"
+  },
+  {
+    "id": "t07-08",
+    "tema": 7,
+    "q": "El que por acción u omisión causa daño a otro, interviniendo culpa o negligencia, está obligado a reparar el daño causado, según:",
+    "opciones": [
+      "El artículo 1902 del Código Civil",
+      "El artículo 1088 del Código Civil",
+      "El artículo 1254 del Código Civil",
+      "El artículo 609 del Código Civil"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la responsabilidad civil extracontractual.",
+    "fuente": "Código Civil, art. 1902"
+  },
+  {
+    "id": "t07-09",
+    "tema": 7,
+    "q": "La propiedad se adquiere, entre otros modos enumerados en el artículo 609 del Código Civil, por:",
+    "opciones": [
+      "Solo por compraventa inscrita",
+      "Ocupación, ley, donación, sucesión testada e intestada y, por consecuencia de ciertos contratos, mediante la tradición",
+      "Únicamente por herencia",
+      "Solo por prescripción adquisitiva"
+    ],
+    "correcta": 1,
+    "explicacion": "También por accesión y prescripción en la forma determinada por la ley.",
+    "fuente": "Código Civil, art. 609"
+  },
+  {
+    "id": "t07-10",
+    "tema": 7,
+    "q": "Pueden testar, según el artículo 662 del Código Civil, todos aquellos a quienes la ley no lo prohíbe expresamente, estando incapacitados para testar:",
+    "opciones": [
+      "Los menores de catorce años y quien habitual o accidentalmente no se hallare en su cabal juicio",
+      "Los menores de dieciocho años en todo caso",
+      "Las personas casadas sin consentimiento del cónyuge",
+      "Los extranjeros residentes en España"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla general: desde los 14 años, salvo testamento ológrafo, que exige mayoría de edad.",
+    "fuente": "Código Civil, art. 663"
+  },
+  {
+    "id": "t08-01",
+    "tema": 8,
+    "q": "No será castigada ninguna acción ni omisión que no esté prevista como delito por ley anterior a su perpetración, según el Código Penal en su:",
+    "opciones": [
+      "Artículo 2.2",
+      "Artículo 1.1",
+      "Artículo 5",
+      "Artículo 10"
+    ],
+    "correcta": 1,
+    "explicacion": "Es el principio de legalidad penal.",
+    "fuente": "Código Penal, art. 1.1"
+  },
+  {
+    "id": "t08-02",
+    "tema": 8,
+    "q": "Las leyes penales no tendrán efecto retroactivo, salvo que favorezcan al reo, según el Código Penal en su:",
+    "opciones": [
+      "Artículo 2.2",
+      "Artículo 1.2",
+      "Artículo 3.1",
+      "Artículo 6.1"
+    ],
+    "correcta": 0,
+    "explicacion": "Retroactividad solo de la ley penal más favorable.",
+    "fuente": "Código Penal, art. 2.2"
+  },
+  {
+    "id": "t08-03",
+    "tema": 8,
+    "q": "Son delitos, según el artículo 10 del Código Penal:",
+    "opciones": [
+      "Solo las acciones dolosas penadas por la ley",
+      "Las conductas inmorales aunque no estén penadas",
+      "Solo los hechos con resultado de muerte",
+      "Las acciones y omisiones dolosas o imprudentes penadas por la ley"
+    ],
+    "correcta": 3,
+    "explicacion": "Incluye acción y omisión, dolo e imprudencia cuando la ley lo prevé.",
+    "fuente": "Código Penal, art. 10"
+  },
+  {
+    "id": "t08-04",
+    "tema": 8,
+    "q": "Está exento de responsabilidad criminal, según el artículo 20 del Código Penal, quien obre:",
+    "opciones": [
+      "Siempre que alegue haber actuado por ira",
+      "En cumplimiento de una orden manifiestamente ilegal",
+      "En legítima defensa de su persona o derechos, cumpliendo los requisitos legales",
+      "Bajo los efectos del alcohol en todo caso"
+    ],
+    "correcta": 2,
+    "explicacion": "La legítima defensa exige agresión ilegítima, necesidad racional del medio y falta de provocación suficiente.",
+    "fuente": "Código Penal, art. 20.4"
+  },
+  {
+    "id": "t08-05",
+    "tema": 8,
+    "q": "Son autores, según el artículo 28 del Código Penal:",
+    "opciones": [
+      "Solo quien ejecuta materialmente el hecho",
+      "Los que cooperan con actos posteriores al delito",
+      "Quienes realizan el hecho por sí solos, conjuntamente o por medio de otro del que se sirven como instrumento",
+      "Quienes conocen el delito y no lo denuncian"
+    ],
+    "correcta": 2,
+    "explicacion": "También inductores y cooperadores necesarios se consideran autores.",
+    "fuente": "Código Penal, art. 28"
+  },
+  {
+    "id": "t08-06",
+    "tema": 8,
+    "q": "La pena de prisión tendrá una duración mínima de tres meses y máxima de veinte años, salvo lo que excepcionalmente dispongan otros preceptos, según el Código Penal en su:",
+    "opciones": [
+      "Artículo 36.2",
+      "Artículo 33.2",
+      "Artículo 50.1",
+      "Artículo 76.1"
+    ],
+    "correcta": 0,
+    "explicacion": "Hay excepciones, como la prisión permanente revisable.",
+    "fuente": "Código Penal, art. 36.2"
+  },
+  {
+    "id": "t08-07",
+    "tema": 8,
+    "q": "Comete asesinato, según el artículo 139 del Código Penal, quien matare a otro concurriendo, entre otras, la circunstancia de:",
+    "opciones": [
+      "Solo premeditación",
+      "Imprudencia grave",
+      "Legítima defensa",
+      "Alevosía, precio, recompensa o promesa, o ensañamiento"
+    ],
+    "correcta": 3,
+    "explicacion": "Sin esas circunstancias, matar a otro es en principio homicidio del art. 138.",
+    "fuente": "Código Penal, art. 139.1"
+  },
+  {
+    "id": "t08-08",
+    "tema": 8,
+    "q": "El que, con ánimo de lucro, tomare las cosas muebles ajenas sin la voluntad de su dueño, sin violencia ni intimidación ni fuerza en las cosas, comete:",
+    "opciones": [
+      "Robo",
+      "Estafa",
+      "Apropiación indebida",
+      "Hurto"
+    ],
+    "correcta": 3,
+    "explicacion": "Con fuerza en las cosas o violencia/intimidación sería robo.",
+    "fuente": "Código Penal, art. 234.1"
+  },
+  {
+    "id": "t08-09",
+    "tema": 8,
+    "q": "Son reos del delito de estafa, según el artículo 248 del Código Penal, los que, con ánimo de lucro, utilizaren:",
+    "opciones": [
+      "Violencia para apoderarse de cosa ajena",
+      "Fuerza en las cosas para acceder al lugar",
+      "Engaño bastante para producir error en otro, induciéndolo a realizar un acto de disposición en perjuicio propio o ajeno",
+      "Un documento falso de identidad en todo caso"
+    ],
+    "correcta": 2,
+    "explicacion": "El núcleo de la estafa es el engaño bastante.",
+    "fuente": "Código Penal, art. 248.1"
+  },
+  {
+    "id": "t08-10",
+    "tema": 8,
+    "q": "La autoridad o funcionario público que, a sabiendas de su injusticia, dictare una resolución arbitraria en un asunto administrativo comete:",
+    "opciones": [
+      "Cohecho",
+      "Prevaricación administrativa",
+      "Malversación",
+      "Tráfico de influencias"
+    ],
+    "correcta": 1,
+    "explicacion": "Cohecho es aceptar dádiva; malversación, apropiarse de caudales públicos.",
+    "fuente": "Código Penal, art. 404"
+  },
+  {
+    "id": "t09-01",
+    "tema": 9,
+    "q": "Nadie podrá ser condenado sino en virtud de sentencia firme dictada por el Juez o Tribunal competente, tras juicio con todas las garantías, según el Código Penal y, en la Ley de Enjuiciamiento Criminal, el principio se refleja en su:",
+    "opciones": [
+      "Artículo 100",
+      "Artículo 259",
+      "Artículo 1",
+      "Artículo 741"
+    ],
+    "correcta": 2,
+    "explicacion": "No hay pena sin juicio previo.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 1"
+  },
+  {
+    "id": "t09-02",
+    "tema": 9,
+    "q": "La acción penal es pública y todos los ciudadanos españoles podrán ejercitarla con arreglo a las prescripciones de la ley, según la LECrim en su:",
+    "opciones": [
+      "Artículo 105",
+      "Artículo 101",
+      "Artículo 110",
+      "Artículo 259"
+    ],
+    "correcta": 1,
+    "explicacion": "El Ministerio Fiscal tiene obligación de ejercitarla según el art. 105, con excepciones.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 101"
+  },
+  {
+    "id": "t09-03",
+    "tema": 9,
+    "q": "Toda persona que presenciare la perpetración de cualquier delito público está obligada a ponerlo inmediatamente en conocimiento del Juez de instrucción, de paz, comarcal o municipal, o del funcionario fiscal más próximo, según la LECrim en su:",
+    "opciones": [
+      "Artículo 262",
+      "Artículo 259",
+      "Artículo 270",
+      "Artículo 282"
+    ],
+    "correcta": 1,
+    "explicacion": "Hay excepciones para impúberes, incapacitados y ciertos parientes.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 259"
+  },
+  {
+    "id": "t09-04",
+    "tema": 9,
+    "q": "La Policía Judicial tiene por objeto, según el artículo 282 de la LECrim:",
+    "opciones": [
+      "Juzgar los delitos leves",
+      "Dictar sentencia en procedimiento abreviado",
+      "Averiguar los delitos públicos que se cometieren en su territorio, practicar diligencias para comprobarlos y descubrir a los delincuentes, y recoger efectos e instrumentos del delito",
+      "Autorizar entradas y registros domiciliarios"
+    ],
+    "correcta": 2,
+    "explicacion": "Actúa bajo dependencia de jueces, tribunales y Ministerio Fiscal en funciones de investigación.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 282"
+  },
+  {
+    "id": "t09-05",
+    "tema": 9,
+    "q": "El atestado que redactaren y las manifestaciones que hicieren los funcionarios de Policía Judicial a consecuencia de averiguaciones practicadas se considerarán, a efectos legales, como:",
+    "opciones": [
+      "Prueba plena del delito",
+      "Denuncias",
+      "Sentencia anticipada",
+      "Confesión del detenido"
+    ],
+    "correcta": 1,
+    "explicacion": "Su valor es de denuncia; deben ser ratificados y valorados en juicio.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 297"
+  },
+  {
+    "id": "t09-06",
+    "tema": 9,
+    "q": "Cualquier persona puede detener, según el artículo 490 de la LECrim:",
+    "opciones": [
+      "Al que intentare cometer un delito en el momento de ir a cometerlo y al delincuente in fraganti, entre otros supuestos",
+      "A quien le deba dinero",
+      "A cualquier sospechoso de una falta leve antigua",
+      "Solo a quien tenga antecedentes penales"
+    ],
+    "correcta": 0,
+    "explicacion": "También a fugados y procesados o condenados en rebeldía, entre otros casos.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 490"
+  },
+  {
+    "id": "t09-07",
+    "tema": 9,
+    "q": "La autoridad o agente de Policía Judicial tendrá obligación de detener, entre otros casos del artículo 492 de la LECrim:",
+    "opciones": [
+      "Solo cuando lo ordene verbalmente un superior sin causa",
+      "A quien se hallare en alguno de los casos del artículo 490 y a quien esté procesado por delito con pena superior a prisión correccional (en la terminología legal) o cuya conducta haga presumir que no comparecerá",
+      "A todo testigo que no quiera declarar",
+      "A cualquier persona indocumentada en todo caso"
+    ],
+    "correcta": 1,
+    "explicacion": "Debe concurrir causa legal de detención; no es una potestad arbitraria.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 492"
+  },
+  {
+    "id": "t09-08",
+    "tema": 9,
+    "q": "Toda persona detenida o presa será informada, de modo que le sea comprensible, de los hechos que se le atribuyen, las razones de su privación de libertad y sus derechos, entre ellos el de designar abogado, según la LECrim en su:",
+    "opciones": [
+      "Artículo 118",
+      "Artículo 520",
+      "Artículo 502",
+      "Artículo 545"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 520 regula derechos del detenido: silencio, abogado, intérprete, comunicación, reconocimiento médico, etc.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 520.2"
+  },
+  {
+    "id": "t09-09",
+    "tema": 9,
+    "q": "La entrada y registro en lugar cerrado que constituya domicilio requerirá, como regla general:",
+    "opciones": [
+      "Autorización verbal del Ministerio Fiscal",
+      "Orden del jefe de la unidad policial",
+      "Auto judicial motivado, salvo consentimiento del titular o flagrante delito",
+      "Consentimiento de cualquier ocupante ocasional"
+    ],
+    "correcta": 2,
+    "explicacion": "Enlaza con el art. 18.2 CE y los arts. 545 y siguientes LECrim.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 546; Constitución española, art. 18.2"
+  },
+  {
+    "id": "t09-10",
+    "tema": 9,
+    "q": "La prisión provisional solo podrá ser acordada cuando concurran, entre otros requisitos del artículo 503 de la LECrim:",
+    "opciones": [
+      "La mera sospecha policial sin indicios",
+      "Que el detenido no tenga domicilio conocido en todo caso",
+      "Que lo solicite la víctima sin más requisitos",
+      "Hecho con caracteres de delito sancionado con pena máxima igual o superior a dos años (con excepciones) e indicios racionales de criminalidad, y un fin legítimo como evitar fuga o destrucción de pruebas"
+    ],
+    "correcta": 3,
+    "explicacion": "Es una medida cautelar excepcional, no una pena anticipada.",
+    "fuente": "Ley de Enjuiciamiento Criminal, art. 503.1"
+  },
+  {
+    "id": "t10-01",
+    "tema": 10,
+    "q": "Están obligados a relacionarse electrónicamente con las Administraciones Públicas, según el artículo 14.2 de la Ley 39/2015:",
+    "opciones": [
+      "Todas las personas físicas en todo caso",
+      "Solo los funcionarios públicos",
+      "Ningún administrado, es siempre voluntario",
+      "Las personas jurídicas, entre otros sujetos"
+    ],
+    "correcta": 3,
+    "explicacion": "También entidades sin personalidad, profesionales colegiados en su actividad, representantes de obligados y empleados públicos en ciertos trámites.",
+    "fuente": "Ley 39/2015, art. 14.2"
+  },
+  {
+    "id": "t10-02",
+    "tema": 10,
+    "q": "El plazo máximo en el que debe notificarse la resolución expresa, si la norma reguladora no fija otro, será de:",
+    "opciones": [
+      "Un mes",
+      "Seis meses",
+      "Treinta días",
+      "Tres meses"
+    ],
+    "correcta": 3,
+    "explicacion": "Regla general del art. 21.3 Ley 39/2015.",
+    "fuente": "Ley 39/2015, art. 21.3"
+  },
+  {
+    "id": "t10-03",
+    "tema": 10,
+    "q": "En los procedimientos iniciados a solicitud del interesado, el vencimiento del plazo máximo sin resolución expresa legitima al interesado para entenderla estimada por silencio administrativo, salvo que una norma con rango de ley o Derecho de la UE establezca lo contrario. Es el:",
+    "opciones": [
+      "Silencio siempre desestimatorio",
+      "Acto presunto nulo en todo caso",
+      "Recurso de alzada automático",
+      "Silencio administrativo positivo o estimatorio como regla general"
+    ],
+    "correcta": 3,
+    "explicacion": "Hay excepciones importantes: derecho de petición, dominio público, medio ambiente, responsabilidad patrimonial, impugnaciones, etc.",
+    "fuente": "Ley 39/2015, art. 24.1"
+  },
+  {
+    "id": "t10-04",
+    "tema": 10,
+    "q": "Salvo que por ley o Derecho de la UE se establezca otro cómputo, los plazos señalados por días se entienden referidos a:",
+    "opciones": [
+      "Días naturales siempre",
+      "Días laborables solo de lunes a viernes sin festivos",
+      "Días hábiles incluyendo sábados",
+      "Días hábiles, excluyéndose sábados, domingos y festivos"
+    ],
+    "correcta": 3,
+    "explicacion": "Desde la Ley 39/2015 el sábado es inhábil a estos efectos.",
+    "fuente": "Ley 39/2015, art. 30.2"
+  },
+  {
+    "id": "t10-05",
+    "tema": 10,
+    "q": "Serán nulos de pleno derecho, según el artículo 47 de la Ley 39/2015, los actos administrativos que:",
+    "opciones": [
+      "Adolezcan de cualquier defecto de forma",
+      "Sean desfavorables para el interesado",
+      "Lesionen derechos y libertades susceptibles de amparo constitucional, entre otros supuestos graves",
+      "No estén motivados en ningún caso, aunque sean favorables"
+    ],
+    "correcta": 2,
+    "explicacion": "La nulidad radical es excepcional; lo demás suele ser anulabilidad del art. 48.",
+    "fuente": "Ley 39/2015, art. 47.1"
+  },
+  {
+    "id": "t10-06",
+    "tema": 10,
+    "q": "Si la solicitud de iniciación no reúne los requisitos exigidos, se requerirá al interesado para que subsane la falta o acompañe documentos en un plazo de:",
+    "opciones": [
+      "Cinco días improrrogables",
+      "Un mes",
+      "Diez días, ampliables hasta cinco en ciertos casos",
+      "Tres días"
+    ],
+    "correcta": 2,
+    "explicacion": "Si no subsana, se le tendrá por desistido previa resolución.",
+    "fuente": "Ley 39/2015, art. 68.1"
+  },
+  {
+    "id": "t10-07",
+    "tema": 10,
+    "q": "El trámite de audiencia, cuando proceda, se realizará una vez instruido el procedimiento y antes de redactar la propuesta de resolución, por un plazo:",
+    "opciones": [
+      "De cinco días exactos",
+      "De un mes",
+      "De tres días",
+      "No inferior a diez días ni superior a quince"
+    ],
+    "correcta": 3,
+    "explicacion": "En él el interesado puede alegar y presentar documentos.",
+    "fuente": "Ley 39/2015, art. 82.2"
+  },
+  {
+    "id": "t10-08",
+    "tema": 10,
+    "q": "Contra las resoluciones y actos que no pongan fin a la vía administrativa podrá interponerse recurso de alzada en el plazo de:",
+    "opciones": [
+      "Un mes si el acto es expreso",
+      "Tres meses si el acto es expreso",
+      "Quince días",
+      "Dos meses"
+    ],
+    "correcta": 0,
+    "explicacion": "Si no es expreso, el plazo es de tres meses desde el silencio.",
+    "fuente": "Ley 39/2015, art. 122.1"
+  },
+  {
+    "id": "t10-09",
+    "tema": 10,
+    "q": "El recurso potestativo de reposición contra actos que pongan fin a la vía administrativa se interpondrá en el plazo de:",
+    "opciones": [
+      "Tres meses si el acto es expreso",
+      "Quince días",
+      "Un mes si el acto es expreso",
+      "Diez días"
+    ],
+    "correcta": 2,
+    "explicacion": "Y debe resolverse y notificarse en un mes.",
+    "fuente": "Ley 39/2015, art. 124.1"
+  },
+  {
+    "id": "t10-10",
+    "tema": 10,
+    "q": "El principio de tipicidad en la potestad sancionadora, recogido en la Ley 40/2015, significa que:",
+    "opciones": [
+      "La Administración puede sancionar conductas no previstas si son graves",
+      "Solo constituyen infracciones administrativas las vulneraciones del ordenamiento previstas como tales por una ley",
+      "Las sanciones pueden imponerse por analogía",
+      "Basta una circular interna para crear infracciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Sin ley previa que tipifique, no hay infracción sancionable.",
+    "fuente": "Ley 40/2015, art. 27.1"
+  },
+  {
+    "id": "t11-01",
+    "tema": 11,
+    "q": "Según el artículo 4 del Reglamento General de Protección de Datos (RGPD), «datos personales» es:",
+    "opciones": [
+      "Solo el nombre y el DNI",
+      "Solo datos de personas jurídicas",
+      "Toda información sobre una persona física identificada o identificable",
+      "Cualquier dato estadístico anónimo"
+    ],
+    "correcta": 2,
+    "explicacion": "Si la persona es identificable directa o indirectamente, es dato personal.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 4.1"
+  },
+  {
+    "id": "t11-02",
+    "tema": 11,
+    "q": "Entre los principios relativos al tratamiento del artículo 5 del RGPD están:",
+    "opciones": [
+      "Solo licitud y consentimiento",
+      "Licitud, lealtad y transparencia; limitación de la finalidad; minimización de datos; exactitud; limitación del plazo de conservación; integridad y confidencialidad",
+      "Publicidad total de los datos y conservación indefinida",
+      "Minimización de derechos del interesado"
+    ],
+    "correcta": 1,
+    "explicacion": "Y el responsable debe ser capaz de demostrar su cumplimiento: responsabilidad proactiva.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 5.1"
+  },
+  {
+    "id": "t11-03",
+    "tema": 11,
+    "q": "El tratamiento solo será lícito si se cumple alguna de las bases del artículo 6 del RGPD, entre ellas:",
+    "opciones": [
+      "Consentimiento, ejecución de un contrato, obligación legal, intereses vitales, interés público o intereses legítimos",
+      "Solo el consentimiento en todos los casos",
+      "La mera conveniencia del responsable",
+      "Que los datos se hayan obtenido de una red social"
+    ],
+    "correcta": 0,
+    "explicacion": "El consentimiento no es la única base jurídica.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 6.1"
+  },
+  {
+    "id": "t11-04",
+    "tema": 11,
+    "q": "En España, el tratamiento de datos de un menor basado en su consentimiento solo es lícito si tiene al menos:",
+    "opciones": [
+      "16 años en todo caso, sin excepción nacional",
+      "14 años",
+      "13 años",
+      "18 años"
+    ],
+    "correcta": 1,
+    "explicacion": "El RGPD permite bajar de 16 hasta 13; España fijó 14 en la LOPDGDD.",
+    "fuente": "Ley Orgánica 3/2018 (LOPDGDD), art. 7.1"
+  },
+  {
+    "id": "t11-05",
+    "tema": 11,
+    "q": "Quedan prohibidos, salvo excepciones del artículo 9 del RGPD, el tratamiento de datos que revelen:",
+    "opciones": [
+      "Nombre y apellidos",
+      "Dirección postal laboral",
+      "Origen racial o étnico, opiniones políticas, convicciones religiosas, afiliación sindical, y datos genéticos, biométricos, de salud o vida u orientación sexual",
+      "Datos de contacto profesional"
+    ],
+    "correcta": 2,
+    "explicacion": "Son las categorías especiales de datos.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 9.1"
+  },
+  {
+    "id": "t11-06",
+    "tema": 11,
+    "q": "El derecho de acceso del artículo 15 del RGPD permite al interesado:",
+    "opciones": [
+      "Exigir el borrado inmediato en todo caso",
+      "Oponerse a cualquier tratamiento sin motivo",
+      "Recibir los datos en formato estructurado para otro responsable",
+      "Obtener confirmación de si se tratan sus datos y, en tal caso, acceder a ellos y a información sobre el tratamiento"
+    ],
+    "correcta": 3,
+    "explicacion": "El borrado es supresión (art. 17), la oposición el art. 21 y la portabilidad el art. 20.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 15.1"
+  },
+  {
+    "id": "t11-07",
+    "tema": 11,
+    "q": "El derecho de supresión o «derecho al olvido» del artículo 17 del RGPD procede, entre otros casos, cuando:",
+    "opciones": [
+      "Siempre, aunque exista obligación legal de conservarlos",
+      "Los datos ya no son necesarios para los fines para los que fueron recogidos o el interesado retira el consentimiento sin otra base jurídica",
+      "Solo si los datos están en internet",
+      "Únicamente tras sentencia judicial"
+    ],
+    "correcta": 1,
+    "explicacion": "Tiene límites, como obligaciones legales o libertad de expresión.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 17.1"
+  },
+  {
+    "id": "t11-08",
+    "tema": 11,
+    "q": "En caso de violación de la seguridad de los datos personales, el responsable la notificará a la autoridad de control, salvo improbable riesgo, sin dilación indebida y a más tardar en:",
+    "opciones": [
+      "24 horas en todo caso",
+      "72 horas desde que tenga constancia de ella",
+      "Un mes",
+      "Diez días hábiles"
+    ],
+    "correcta": 1,
+    "explicacion": "Si es fuera de plazo, debe explicar los motivos.",
+    "fuente": "Reglamento (UE) 2016/679 (RGPD), art. 33.1"
+  },
+  {
+    "id": "t11-09",
+    "tema": 11,
+    "q": "Las imágenes captadas por sistemas de videovigilancia, según el artículo 22 de la LOPDGDD, se suprimirán con carácter general en el plazo máximo de:",
+    "opciones": [
+      "Un mes desde su captación",
+      "72 horas",
+      "Un año",
+      "Seis meses"
+    ],
+    "correcta": 0,
+    "explicacion": "Salvo que deban conservarse para acreditar infracciones o a disposición judicial/policial.",
+    "fuente": "Ley Orgánica 3/2018 (LOPDGDD), art. 22.3"
+  },
+  {
+    "id": "t11-10",
+    "tema": 11,
+    "q": "La autoridad de control independiente en España en materia de protección de datos es:",
+    "opciones": [
+      "La Agencia Española de Protección de Datos (AEPD)",
+      "El Instituto Nacional de Estadística",
+      "La Comisión Nacional de los Mercados y la Competencia",
+      "El Defensor del Pueblo"
+    ],
+    "correcta": 0,
+    "explicacion": "La LOPDGDD regula su naturaleza, presidencia y funciones.",
+    "fuente": "Ley Orgánica 3/2018 (LOPDGDD), art. 43"
+  },
+  {
+    "id": "t12-01",
+    "tema": 12,
+    "q": "Se consideran extranjeros, a efectos de la Ley Orgánica 4/2000, quienes:",
+    "opciones": [
+      "Carezcan de la nacionalidad española",
+      "Carezcan de residencia en España aunque sean españoles",
+      "Hayan nacido fuera de España aunque tengan nacionalidad española",
+      "No tengan pasaporte en vigor siendo españoles"
+    ],
+    "correcta": 0,
+    "explicacion": "El criterio es no tener nacionalidad española, con régimen especial para ciudadanos UE.",
+    "fuente": "Ley Orgánica 4/2000, art. 1.1"
+  },
+  {
+    "id": "t12-02",
+    "tema": 12,
+    "q": "La Ley Orgánica 4/2000 no se aplica, entre otros, a:",
+    "opciones": [
+      "Ningún extranjero, se aplica a todos por igual",
+      "Los nacionales de Estados miembros de la Unión Europea, que se rigen por el régimen comunitario, sin perjuicio de lo más favorable",
+      "Los refugiados en todo caso",
+      "Los menores extranjeros"
+    ],
+    "correcta": 1,
+    "explicacion": "Los ciudadanos UE tienen régimen propio de libre circulación.",
+    "fuente": "Ley Orgánica 4/2000, art. 2"
+  },
+  {
+    "id": "t12-03",
+    "tema": 12,
+    "q": "Los extranjeros gozarán en España de los derechos y libertades reconocidos en el Título I de la Constitución en los términos establecidos en:",
+    "opciones": [
+      "Solo en su ley nacional de origen",
+      "Únicamente si tienen residencia de larga duración",
+      "Los tratados internacionales, la Ley Orgánica 4/2000 y las leyes que regulen su ejercicio",
+      "La Constitución sin ninguna ley de desarrollo"
+    ],
+    "correcta": 2,
+    "explicacion": "Es la fórmula del art. 3.1 LO 4/2000, interpretada conforme a la DUDH.",
+    "fuente": "Ley Orgánica 4/2000, art. 3.1"
+  },
+  {
+    "id": "t12-04",
+    "tema": 12,
+    "q": "Para entrar en territorio español, el extranjero deberá hacerlo por los puestos habilitados y hallarse provisto de pasaporte o documento de viaje y, cuando sea exigible:",
+    "opciones": [
+      "Solo el billete de vuelta en todo caso",
+      "Autorización de residencia previa siempre",
+      "Certificado de antecedentes penales en todo caso",
+      "Visado, además de acreditar medios económicos y requisitos de entrada"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 25 exige pasaporte/documento, visado si procede y no estar incurso en prohibición.",
+    "fuente": "Ley Orgánica 4/2000, art. 25.1"
+  },
+  {
+    "id": "t12-05",
+    "tema": 12,
+    "q": "La estancia es la permanencia en territorio español por un período de tiempo no superior a:",
+    "opciones": [
+      "Treinta días",
+      "Seis meses",
+      "Un año",
+      "Noventa días"
+    ],
+    "correcta": 3,
+    "explicacion": "Superado ese plazo se necesita autorización de residencia, salvo excepciones.",
+    "fuente": "Ley Orgánica 4/2000, art. 30.1"
+  },
+  {
+    "id": "t12-06",
+    "tema": 12,
+    "q": "Tendrán derecho a obtener autorización de residencia de larga duración los extranjeros que hayan tenido residencia legal y continuada en España durante:",
+    "opciones": [
+      "Cinco años",
+      "Dos años",
+      "Tres años",
+      "Diez años"
+    ],
+    "correcta": 0,
+    "explicacion": "Con excepciones y reglas de cómputo de ausencias.",
+    "fuente": "Ley Orgánica 4/2000, art. 32.1"
+  },
+  {
+    "id": "t12-07",
+    "tema": 12,
+    "q": "El derecho a la reagrupación familiar se reconoce en la LO 4/2000 a los extranjeros residentes para reagrupar, entre otros, a:",
+    "opciones": [
+      "Cualquier familiar hasta cuarto grado",
+      "Solo a sus padres en todo caso",
+      "Su cónyuge o pareja análoga, hijos menores y ascendientes en los casos previstos",
+      "Amigos y conocidos sin parentesco"
+    ],
+    "correcta": 2,
+    "explicacion": "La ley detalla familiares reagrupables y requisitos de vivienda y medios.",
+    "fuente": "Ley Orgánica 4/2000, art. 17"
+  },
+  {
+    "id": "t12-08",
+    "tema": 12,
+    "q": "Encontrarse irregularmente en territorio español por no haber obtenido prórroga de estancia, carecer de autorización de residencia o tenerla caducada más de tres meses sin solicitar renovación es infracción:",
+    "opciones": [
+      "Grave",
+      "Leve",
+      "Muy grave",
+      "No es infracción"
+    ],
+    "correcta": 0,
+    "explicacion": "Está en el catálogo de infracciones graves del art. 53.",
+    "fuente": "Ley Orgánica 4/2000, art. 53.1.a"
+  },
+  {
+    "id": "t12-09",
+    "tema": 12,
+    "q": "La expulsión del territorio español podrá acordarse, en lugar de la multa, cuando el extranjero cometa determinadas infracciones graves o muy graves, según la LO 4/2000 en su:",
+    "opciones": [
+      "Artículo 52",
+      "Artículo 61",
+      "Artículo 28",
+      "Artículo 57"
+    ],
+    "correcta": 3,
+    "explicacion": "La expulsión lleva aparejada prohibición de entrada por el plazo que se fije.",
+    "fuente": "Ley Orgánica 4/2000, art. 57.1"
+  },
+  {
+    "id": "t12-10",
+    "tema": 12,
+    "q": "El internamiento de un extranjero en un Centro de Internamiento (CIE), autorizado judicialmente para asegurar la expulsión, devolución o regreso, no podrá exceder de:",
+    "opciones": [
+      "Treinta días",
+      "Noventa días",
+      "Sesenta días",
+      "Seis meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Es el máximo legal, sin prórroga que lo supere.",
+    "fuente": "Ley Orgánica 4/2000, art. 62.2"
+  }
+]

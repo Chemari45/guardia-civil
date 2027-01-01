@@ -1,0 +1,1676 @@
+{
+  "ortografia": [
+    {
+      "id": "ort-01",
+      "frase": "El avion despegó a las ocho y llegó a Cádiz sin retraso.",
+      "subrayadas": [
+        "avion",
+        "despegó",
+        "Cádiz",
+        "retraso"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "«Avión» es aguda terminada en -n y lleva tilde; las demás están bien escritas."
+    },
+    {
+      "id": "ort-02",
+      "frase": "Ayer fuimos a la playa y nadamos hasta la boya amarilla.",
+      "subrayadas": [
+        "playa",
+        "nadamos",
+        "boya",
+        "amarilla"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «boya» se escribe con b e y, y ninguna necesita tilde."
+    },
+    {
+      "id": "ort-03",
+      "frase": "La habitación estaba limpia, pero el baño tenía una tuberia rota.",
+      "subrayadas": [
+        "habitación",
+        "limpia",
+        "baño",
+        "tuberia"
+      ],
+      "incorrectas": [
+        3
+      ],
+      "explicacion": "«Tubería» lleva tilde porque la i tónica forma hiato con la a."
+    },
+    {
+      "id": "ort-04",
+      "frase": "Vino a verme porque havia un problema con el coche.",
+      "subrayadas": [
+        "Vino",
+        "verme",
+        "havia",
+        "coche"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "Es «había», con b y tilde en la i; viene del verbo haber."
+    },
+    {
+      "id": "ort-05",
+      "frase": "El exámen de matemáticas fue difícil, pero lo aprobó con buena nota.",
+      "subrayadas": [
+        "exámen",
+        "matemáticas",
+        "difícil",
+        "aprobó"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "«Examen» es llana terminada en -n y no lleva tilde; su plural, «exámenes», sí la lleva."
+    },
+    {
+      "id": "ort-06",
+      "frase": "Tienes que habrir la ventana porque hace mucho calor.",
+      "subrayadas": [
+        "Tienes",
+        "habrir",
+        "ventana",
+        "calor"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "«Abrir» se escribe sin h inicial."
+    },
+    {
+      "id": "ort-07",
+      "frase": "El pajaro cantaba en el arbol del jardín cada mañana.",
+      "subrayadas": [
+        "pajaro",
+        "cantaba",
+        "arbol",
+        "jardín"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "«Pájaro» es esdrújula y «árbol» es llana terminada en -l; ambas llevan tilde."
+    },
+    {
+      "id": "ort-08",
+      "frase": "La jente del pueblo celebró la fiesta en la plaza mayor.",
+      "subrayadas": [
+        "jente",
+        "pueblo",
+        "celebró",
+        "plaza"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "«Gente» se escribe con g, no con j."
+    },
+    {
+      "id": "ort-09",
+      "frase": "El caballo corría por el campo y levantaba mucho polvo.",
+      "subrayadas": [
+        "caballo",
+        "corría",
+        "campo",
+        "polvo"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «caballo» con ll y «corría» con tilde por el hiato."
+    },
+    {
+      "id": "ort-10",
+      "frase": "Yo no se la respuesta, pero mañana la buscaré en el libro.",
+      "subrayadas": [
+        "se",
+        "respuesta",
+        "mañana",
+        "buscaré"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Es «sé», del verbo saber, con tilde diacrítica para distinguirlo de «se»."
+    },
+    {
+      "id": "ort-11",
+      "frase": "El tubo que comprar un billete nuevo porque perdió el suyo.",
+      "subrayadas": [
+        "tubo",
+        "comprar",
+        "billete",
+        "perdió"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Es «tuvo», del verbo tener, con v; «tubo» con b es el cilindro hueco."
+    },
+    {
+      "id": "ort-12",
+      "frase": "La llave está en el cajón de la cocina, junto a las cucharas.",
+      "subrayadas": [
+        "llave",
+        "cajón",
+        "cocina",
+        "cucharas"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «llave» con ll y «cajón» aguda terminada en -n con tilde."
+    },
+    {
+      "id": "ort-13",
+      "frase": "Ayer tube que madrugar para llegar a tiempo al trabajo.",
+      "subrayadas": [
+        "tube",
+        "madrugar",
+        "llegar",
+        "trabajo"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Es «tuve», del verbo tener, con v."
+    },
+    {
+      "id": "ort-14",
+      "frase": "Elije bien el color de la camisa porque te queda muy bien el azul.",
+      "subrayadas": [
+        "Elije",
+        "color",
+        "camisa",
+        "azul"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "«Elige» se escribe con g; ante e, el verbo elegir mantiene la g."
+    },
+    {
+      "id": "ort-15",
+      "frase": "La istoria del castillo es muy antigua y tambien interesante.",
+      "subrayadas": [
+        "istoria",
+        "castillo",
+        "antigua",
+        "tambien"
+      ],
+      "incorrectas": [
+        0,
+        3
+      ],
+      "explicacion": "«Historia» lleva h inicial y «también» es aguda terminada en -n, con tilde."
+    },
+    {
+      "id": "ort-16",
+      "frase": "El profesor explicó la lección con mucha pasciencia y claridad.",
+      "subrayadas": [
+        "profesor",
+        "explicó",
+        "lección",
+        "pasciencia"
+      ],
+      "incorrectas": [
+        3
+      ],
+      "explicacion": "«Paciencia» se escribe con c, sin s: pa-cien-cia."
+    },
+    {
+      "id": "ort-17",
+      "frase": "En invierno nieva en la sierra y hace un frío intenso.",
+      "subrayadas": [
+        "invierno",
+        "nieva",
+        "sierra",
+        "frío"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «invierno» con v y «frío» con tilde por el hiato."
+    },
+    {
+      "id": "ort-18",
+      "frase": "La película era tan aburrida que me dormí en el sillon.",
+      "subrayadas": [
+        "película",
+        "aburrida",
+        "dormí",
+        "sillon"
+      ],
+      "incorrectas": [
+        3
+      ],
+      "explicacion": "«Sillón» es aguda terminada en -n y lleva tilde."
+    },
+    {
+      "id": "ort-19",
+      "frase": "Voy a cojer el autobús de las siete para ir a la estación.",
+      "subrayadas": [
+        "cojer",
+        "autobús",
+        "siete",
+        "estación"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "«Coger» se escribe con g, no con j."
+    },
+    {
+      "id": "ort-20",
+      "frase": "El miercoles iremos al medico para revisar la rodilla.",
+      "subrayadas": [
+        "miercoles",
+        "iremos",
+        "medico",
+        "rodilla"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "«Miércoles» y «médico» son esdrújulas y llevan tilde."
+    },
+    {
+      "id": "ort-21",
+      "frase": "La hierva del jardín estaba mojada después de la lluvia.",
+      "subrayadas": [
+        "hierva",
+        "jardín",
+        "mojada",
+        "lluvia"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "La planta es «hierba», con b; «hierva» sería del verbo hervir."
+    },
+    {
+      "id": "ort-22",
+      "frase": "El reloj de la torre marca las doce y suena la campana.",
+      "subrayadas": [
+        "reloj",
+        "torre",
+        "doce",
+        "campana"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien escritas y ninguna necesita tilde."
+    },
+    {
+      "id": "ort-23",
+      "frase": "Quiero que me des un vaso de agua fria, por favor.",
+      "subrayadas": [
+        "Quiero",
+        "vaso",
+        "fria",
+        "favor"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "«Fría» lleva tilde porque la i tónica forma hiato con la a."
+    },
+    {
+      "id": "ort-24",
+      "frase": "El niño se calló al suelo y se hizo daño en la rodilla.",
+      "subrayadas": [
+        "calló",
+        "suelo",
+        "daño",
+        "rodilla"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Al suelo uno se «cayó», del verbo caer; «calló» es de callar."
+    },
+    {
+      "id": "ort-25",
+      "frase": "La abuela cosia una camisa mientras escuchaba la radio en la cosina.",
+      "subrayadas": [
+        "cosia",
+        "camisa",
+        "radio",
+        "cosina"
+      ],
+      "incorrectas": [
+        0,
+        3
+      ],
+      "explicacion": "«Cosía» lleva tilde por el hiato y «cocina» se escribe con c."
+    },
+    {
+      "id": "ort-26",
+      "frase": "En verano viajamos a francia y visitamos París y Lyon.",
+      "subrayadas": [
+        "verano",
+        "francia",
+        "París",
+        "Lyon"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Los nombres de países van con mayúscula inicial: «Francia»."
+    },
+    {
+      "id": "ort-27",
+      "frase": "El coche nuebo consume menos gasolina que el antiguo.",
+      "subrayadas": [
+        "coche",
+        "nuebo",
+        "gasolina",
+        "antiguo"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "«Nuevo» se escribe con v."
+    },
+    {
+      "id": "ort-28",
+      "frase": "La carta llegó ayer, pero todavía no la he leido.",
+      "subrayadas": [
+        "carta",
+        "llegó",
+        "todavía",
+        "leido"
+      ],
+      "incorrectas": [
+        3
+      ],
+      "explicacion": "«Leído» lleva tilde porque la i tónica forma hiato con la o."
+    },
+    {
+      "id": "ort-29",
+      "frase": "El arbol de la plaza tiene las ojas verdes en primavera.",
+      "subrayadas": [
+        "arbol",
+        "plaza",
+        "ojas",
+        "primavera"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "«Árbol» lleva tilde y «hojas» se escribe con h inicial."
+    },
+    {
+      "id": "ort-30",
+      "frase": "El zapato isquierdo me aprieta porque es un número menor.",
+      "subrayadas": [
+        "zapato",
+        "isquierdo",
+        "aprieta",
+        "número"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "«Izquierdo» se escribe con z."
+    }
+  ],
+  "gramatica": [
+    {
+      "id": "gram-01",
+      "frase": "Pienso de que mañana vendrá mi hermano a casa.",
+      "subrayadas": [
+        "Pienso",
+        "de que",
+        "mañana",
+        "hermano"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Dequeísmo: pensar no rige preposición; lo correcto es «pienso que»."
+    },
+    {
+      "id": "gram-02",
+      "frase": "Me alegro de que hayas aprobado el examen final.",
+      "subrayadas": [
+        "alegro",
+        "de que",
+        "hayas",
+        "aprobado"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «alegrarse de que» sí lleva la preposición de."
+    },
+    {
+      "id": "gram-03",
+      "frase": "Las niñas estaba jugando en el parque toda la tarde.",
+      "subrayadas": [
+        "niñas",
+        "estaba",
+        "jugando",
+        "parque"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Concordancia: el sujeto «las niñas» es plural, así que debe ser «estaban»."
+    },
+    {
+      "id": "gram-04",
+      "frase": "Habían muchas personas en la sala de espera.",
+      "subrayadas": [
+        "Habían",
+        "muchas",
+        "personas",
+        "espera"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Haber impersonal va en singular: «había muchas personas»."
+    },
+    {
+      "id": "gram-05",
+      "frase": "La dije que viniera pronto a cenar.",
+      "subrayadas": [
+        "La",
+        "dije",
+        "viniera",
+        "cenar"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Laísmo: decir lleva complemento indirecto, así que es «le dije»."
+    },
+    {
+      "id": "gram-06",
+      "frase": "Ayer la di un regalo a mi madre por su cumpleaños.",
+      "subrayadas": [
+        "la",
+        "di",
+        "regalo",
+        "madre"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Laísmo: a quien se da algo es complemento indirecto; es «le di»."
+    },
+    {
+      "id": "gram-07",
+      "frase": "Los alumno llegaron tarde y no trajo los libros.",
+      "subrayadas": [
+        "alumno",
+        "llegaron",
+        "trajo",
+        "libros"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "Debe ser «los alumnos» y «no trajeron», en plural como el resto de la frase."
+    },
+    {
+      "id": "gram-08",
+      "frase": "El equipo ganó el partido por dos goles a cero.",
+      "subrayadas": [
+        "equipo",
+        "ganó",
+        "partido",
+        "goles"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «equipo» es singular y concuerda con «ganó»."
+    },
+    {
+      "id": "gram-09",
+      "frase": "Es seguro de que el tren llegará a su hora.",
+      "subrayadas": [
+        "seguro",
+        "de que",
+        "tren",
+        "llegará"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Dequeísmo: lo correcto es «es seguro que», sin de."
+    },
+    {
+      "id": "gram-10",
+      "frase": "La casa es amplio y tiene un jardín grande.",
+      "subrayadas": [
+        "casa",
+        "amplio",
+        "jardín",
+        "grande"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Concordancia de género: «la casa» es femenino, así que es «amplia»."
+    },
+    {
+      "id": "gram-11",
+      "frase": "Me recuerdo de aquel día con mucha claridad.",
+      "subrayadas": [
+        "Me recuerdo",
+        "aquel",
+        "día",
+        "claridad"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Recordar no es pronominal con de: «recuerdo aquel día» o «me acuerdo de aquel día»."
+    },
+    {
+      "id": "gram-12",
+      "frase": "Se acordó de cerrar la puerta antes de salir.",
+      "subrayadas": [
+        "acordó",
+        "de cerrar",
+        "puerta",
+        "salir"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «acordarse de» sí lleva la preposición de."
+    },
+    {
+      "id": "gram-13",
+      "frase": "Insistió que vendría, aunque nadie le creyó.",
+      "subrayadas": [
+        "Insistió que",
+        "vendría",
+        "nadie",
+        "creyó"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Queísmo: insistir rige en; lo correcto es «insistió en que»."
+    },
+    {
+      "id": "gram-14",
+      "frase": "El perro y el gato se pelea en el patio cada día.",
+      "subrayadas": [
+        "perro",
+        "gato",
+        "pelea",
+        "patio"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "El sujeto es compuesto y plural: «se pelean»."
+    },
+    {
+      "id": "gram-15",
+      "frase": "Habían dos sillas rota en la cocina de la abuela.",
+      "subrayadas": [
+        "Habían",
+        "sillas",
+        "rota",
+        "cocina"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "Haber impersonal va en singular, «había», y el adjetivo debe ir en plural: «rotas»."
+    },
+    {
+      "id": "gram-16",
+      "frase": "Lo dije a Juan que no viniera tan temprano.",
+      "subrayadas": [
+        "Lo",
+        "dije",
+        "Juan",
+        "temprano"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Loísmo: a Juan es complemento indirecto; es «le dije a Juan»."
+    },
+    {
+      "id": "gram-17",
+      "frase": "Le entregué las llaves al conserje esta mañana.",
+      "subrayadas": [
+        "Le",
+        "entregué",
+        "llaves",
+        "conserje"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «le» es el complemento indirecto correcto."
+    },
+    {
+      "id": "gram-18",
+      "frase": "Se enteró que había ganado el premio.",
+      "subrayadas": [
+        "enteró que",
+        "había",
+        "ganado",
+        "premio"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Queísmo: enterarse rige de; lo correcto es «se enteró de que»."
+    },
+    {
+      "id": "gram-19",
+      "frase": "Cada uno de los alumnos trajeron su libro.",
+      "subrayadas": [
+        "Cada uno",
+        "alumnos",
+        "trajeron",
+        "libro"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "«Cada uno» es singular, así que el verbo debe ser «trajo»."
+    },
+    {
+      "id": "gram-20",
+      "frase": "Pienso de que las casa están vacías desde ayer.",
+      "subrayadas": [
+        "Pienso",
+        "de que",
+        "casa",
+        "vacías"
+      ],
+      "incorrectas": [
+        1,
+        2
+      ],
+      "explicacion": "Dequeísmo, «pienso que», y concordancia: «las casas están vacías»."
+    },
+    {
+      "id": "gram-21",
+      "frase": "A María la gusta mucho leer novelas históricas.",
+      "subrayadas": [
+        "María",
+        "la gusta",
+        "leer",
+        "novelas"
+      ],
+      "incorrectas": [
+        1
+      ],
+      "explicacion": "Laísmo: gustar lleva complemento indirecto; es «le gusta»."
+    },
+    {
+      "id": "gram-22",
+      "frase": "Confío en que todo saldrá bien mañana.",
+      "subrayadas": [
+        "Confío",
+        "en que",
+        "saldrá",
+        "mañana"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: «confiar en que» lleva la preposición en."
+    },
+    {
+      "id": "gram-23",
+      "frase": "Ninguno de los niños vinieron a la fiesta.",
+      "subrayadas": [
+        "Ninguno",
+        "niños",
+        "vinieron",
+        "fiesta"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "«Ninguno» es singular, así que el verbo debe ser «vino»."
+    },
+    {
+      "id": "gram-24",
+      "frase": "Depende que lo intentes para aprobar el examen.",
+      "subrayadas": [
+        "Depende que",
+        "intentes",
+        "aprobar",
+        "examen"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Queísmo: depender rige de; lo correcto es «depende de que»."
+    },
+    {
+      "id": "gram-25",
+      "frase": "La dije de que viniera mañana a mi casa.",
+      "subrayadas": [
+        "La",
+        "dije",
+        "de que",
+        "viniera"
+      ],
+      "incorrectas": [
+        0,
+        2
+      ],
+      "explicacion": "Laísmo y dequeísmo: lo correcto es «le dije que viniera»."
+    },
+    {
+      "id": "gram-26",
+      "frase": "El agua está frío en la nevera.",
+      "subrayadas": [
+        "agua",
+        "está",
+        "frío",
+        "nevera"
+      ],
+      "incorrectas": [
+        2
+      ],
+      "explicacion": "«Agua» es femenino aunque lleve «el»; el adjetivo debe ser «fría»."
+    },
+    {
+      "id": "gram-27",
+      "frase": "Se alquila pisos en el centro de la ciudad.",
+      "subrayadas": [
+        "alquila",
+        "pisos",
+        "centro",
+        "ciudad"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Concordancia: con «pisos» en plural debe ser «se alquilan pisos»."
+    },
+    {
+      "id": "gram-28",
+      "frase": "Había mucha gente en la plaza durante la fiesta.",
+      "subrayadas": [
+        "Había",
+        "mucha",
+        "gente",
+        "plaza"
+      ],
+      "incorrectas": [],
+      "explicacion": "Todas están bien: haber impersonal en singular, «había»."
+    },
+    {
+      "id": "gram-29",
+      "frase": "Las flores del jardín es bonita en primavera.",
+      "subrayadas": [
+        "flores",
+        "jardín",
+        "es",
+        "bonita"
+      ],
+      "incorrectas": [
+        2,
+        3
+      ],
+      "explicacion": "El sujeto «las flores» es plural: «son bonitas»."
+    },
+    {
+      "id": "gram-30",
+      "frase": "Me alegro que hayas venido a visitarnos hoy.",
+      "subrayadas": [
+        "alegro que",
+        "hayas",
+        "venido",
+        "visitarnos"
+      ],
+      "incorrectas": [
+        0
+      ],
+      "explicacion": "Queísmo: alegrarse rige de; lo correcto es «me alegro de que»."
+    }
+  ],
+  "ingles": [
+    {
+      "id": "eng-01",
+      "bloque": "vocabulario",
+      "q": "What does \"dog\" mean in Spanish?",
+      "opciones": [
+        "perro",
+        "gato",
+        "casa",
+        "libro"
+      ],
+      "correcta": 0,
+      "explicacion": "Dog es perro; cat es gato.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-02",
+      "bloque": "vocabulario",
+      "q": "What does \"house\" mean in Spanish?",
+      "opciones": [
+        "coche",
+        "puerta",
+        "mesa",
+        "casa"
+      ],
+      "correcta": 3,
+      "explicacion": "House es casa.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-03",
+      "bloque": "vocabulario",
+      "q": "What does \"book\" mean in Spanish?",
+      "opciones": [
+        "silla",
+        "agua",
+        "pan",
+        "libro"
+      ],
+      "correcta": 3,
+      "explicacion": "Book es libro.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-04",
+      "bloque": "vocabulario",
+      "q": "What does \"water\" mean in Spanish?",
+      "opciones": [
+        "leche",
+        "pan",
+        "queso",
+        "agua"
+      ],
+      "correcta": 3,
+      "explicacion": "Water es agua; milk es leche.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-05",
+      "bloque": "vocabulario",
+      "q": "What does \"school\" mean in Spanish?",
+      "opciones": [
+        "escuela",
+        "hospital",
+        "tienda",
+        "parque"
+      ],
+      "correcta": 0,
+      "explicacion": "School es escuela o colegio.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-06",
+      "bloque": "vocabulario",
+      "q": "What does \"happy\" mean in Spanish?",
+      "opciones": [
+        "triste",
+        "enfermo",
+        "enfadado",
+        "feliz"
+      ],
+      "correcta": 3,
+      "explicacion": "Happy es feliz o contento.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-07",
+      "bloque": "vocabulario",
+      "q": "What does \"big\" mean in Spanish?",
+      "opciones": [
+        "pequeño",
+        "rápido",
+        "lento",
+        "grande"
+      ],
+      "correcta": 3,
+      "explicacion": "Big es grande; small es pequeño.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-08",
+      "bloque": "vocabulario",
+      "q": "What does \"fast\" mean in Spanish?",
+      "opciones": [
+        "lento",
+        "alto",
+        "bajo",
+        "rápido"
+      ],
+      "correcta": 3,
+      "explicacion": "Fast es rápido.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-09",
+      "bloque": "vocabulario",
+      "q": "What does \"mother\" mean in Spanish?",
+      "opciones": [
+        "madre",
+        "padre",
+        "hermano",
+        "hija"
+      ],
+      "correcta": 0,
+      "explicacion": "Mother es madre; father es padre.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-10",
+      "bloque": "vocabulario",
+      "q": "What does \"friend\" mean in Spanish?",
+      "opciones": [
+        "enemigo",
+        "profesor",
+        "vecino",
+        "amigo"
+      ],
+      "correcta": 3,
+      "explicacion": "Friend es amigo.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-11",
+      "bloque": "vocabulario",
+      "q": "What does \"breakfast\" mean in Spanish?",
+      "opciones": [
+        "desayuno",
+        "comida",
+        "cena",
+        "merienda"
+      ],
+      "correcta": 0,
+      "explicacion": "Breakfast es desayuno.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-12",
+      "bloque": "vocabulario",
+      "q": "What does \"weather\" mean in Spanish?",
+      "opciones": [
+        "hora",
+        "reloj",
+        "día",
+        "tiempo atmosférico"
+      ],
+      "correcta": 3,
+      "explicacion": "Weather es el tiempo atmosférico, no la hora.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-13",
+      "bloque": "vocabulario",
+      "q": "What does \"cheap\" mean in Spanish?",
+      "opciones": [
+        "barato",
+        "caro",
+        "nuevo",
+        "viejo"
+      ],
+      "correcta": 0,
+      "explicacion": "Cheap es barato; expensive es caro.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-14",
+      "bloque": "vocabulario",
+      "q": "What does \"young\" mean in Spanish?",
+      "opciones": [
+        "viejo",
+        "bajo",
+        "alto",
+        "joven"
+      ],
+      "correcta": 3,
+      "explicacion": "Young es joven.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-15",
+      "bloque": "vocabulario",
+      "q": "What does \"job\" mean in Spanish?",
+      "opciones": [
+        "trabajo",
+        "escuela",
+        "casa",
+        "tienda"
+      ],
+      "correcta": 0,
+      "explicacion": "Job es trabajo o empleo.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-16",
+      "bloque": "vocabulario",
+      "q": "What does \"travel\" mean in Spanish?",
+      "opciones": [
+        "dormir",
+        "comer",
+        "leer",
+        "viajar"
+      ],
+      "correcta": 3,
+      "explicacion": "Travel es viajar.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-17",
+      "bloque": "vocabulario",
+      "q": "What does \"kitchen\" mean in Spanish?",
+      "opciones": [
+        "cocina",
+        "baño",
+        "dormitorio",
+        "salón"
+      ],
+      "correcta": 0,
+      "explicacion": "Kitchen es cocina.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-18",
+      "bloque": "vocabulario",
+      "q": "What does \"summer\" mean in Spanish?",
+      "opciones": [
+        "invierno",
+        "primavera",
+        "otoño",
+        "verano"
+      ],
+      "correcta": 3,
+      "explicacion": "Summer es verano.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-19",
+      "bloque": "vocabulario",
+      "q": "What does \"buy\" mean in Spanish?",
+      "opciones": [
+        "vender",
+        "abrir",
+        "comprar",
+        "cerrar"
+      ],
+      "correcta": 2,
+      "explicacion": "Buy es comprar; sell es vender.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-20",
+      "bloque": "vocabulario",
+      "q": "What does \"always\" mean in Spanish?",
+      "opciones": [
+        "nunca",
+        "a veces",
+        "ayer",
+        "siempre"
+      ],
+      "correcta": 3,
+      "explicacion": "Always es siempre; never es nunca.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-21",
+      "bloque": "gramatica",
+      "q": "She ___ to school every day.",
+      "opciones": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "correcta": 1,
+      "explicacion": "Con she, he o it el verbo lleva -s: she goes.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-22",
+      "bloque": "gramatica",
+      "q": "I ___ a student.",
+      "opciones": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correcta": 0,
+      "explicacion": "Con I se usa am.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-23",
+      "bloque": "gramatica",
+      "q": "They ___ playing football now.",
+      "opciones": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "correcta": 2,
+      "explicacion": "Con they se usa are en el presente continuo.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-24",
+      "bloque": "gramatica",
+      "q": "He ___ like coffee.",
+      "opciones": [
+        "don't",
+        "aren't",
+        "isn't",
+        "doesn't"
+      ],
+      "correcta": 3,
+      "explicacion": "Con he se niega con doesn't.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-25",
+      "bloque": "gramatica",
+      "q": "Yesterday we ___ to the beach.",
+      "opciones": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "correcta": 2,
+      "explicacion": "Yesterday pide pasado: went es el pasado de go.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-26",
+      "bloque": "gramatica",
+      "q": "There ___ a book on the table.",
+      "opciones": [
+        "are",
+        "am",
+        "is",
+        "be"
+      ],
+      "correcta": 2,
+      "explicacion": "Con un sustantivo singular se usa there is.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-27",
+      "bloque": "gramatica",
+      "q": "My sister is ___ than me.",
+      "opciones": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correcta": 1,
+      "explicacion": "El comparativo de tall es taller, seguido de than.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-28",
+      "bloque": "gramatica",
+      "q": "This is the ___ film of the year.",
+      "opciones": [
+        "good",
+        "better",
+        "best",
+        "more good"
+      ],
+      "correcta": 2,
+      "explicacion": "El superlativo de good es best.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-29",
+      "bloque": "gramatica",
+      "q": "I have lived here ___ 2020.",
+      "opciones": [
+        "for",
+        "since",
+        "from",
+        "at"
+      ],
+      "correcta": 1,
+      "explicacion": "Since se usa con un momento concreto, como 2020.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-30",
+      "bloque": "gramatica",
+      "q": "She ___ swim very well.",
+      "opciones": [
+        "can",
+        "cans",
+        "to can",
+        "can to"
+      ],
+      "correcta": 0,
+      "explicacion": "Can va seguido del verbo sin to: can swim.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-31",
+      "bloque": "gramatica",
+      "q": "We ___ visit Madrid tomorrow.",
+      "opciones": [
+        "are going to",
+        "goes to",
+        "going",
+        "is go"
+      ],
+      "correcta": 0,
+      "explicacion": "Para planes futuros se usa be going to: we are going to.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-32",
+      "bloque": "gramatica",
+      "q": "If it rains, we ___ at home.",
+      "opciones": [
+        "stay",
+        "will stay",
+        "stayed",
+        "stays"
+      ],
+      "correcta": 1,
+      "explicacion": "En el primer condicional, tras if va presente y luego will.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-33",
+      "bloque": "gramatica",
+      "q": "The book ___ by a famous writer.",
+      "opciones": [
+        "write",
+        "wrote",
+        "was written",
+        "writes"
+      ],
+      "correcta": 2,
+      "explicacion": "Es pasiva en pasado: was written.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-34",
+      "bloque": "gramatica",
+      "q": "I didn't see ___ at the party.",
+      "opciones": [
+        "somebody",
+        "anybody",
+        "everybody",
+        "someone"
+      ],
+      "correcta": 1,
+      "explicacion": "En frases negativas se usa anybody.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-35",
+      "bloque": "gramatica",
+      "q": "How ___ water do you drink every day?",
+      "opciones": [
+        "many",
+        "few",
+        "much",
+        "lot"
+      ],
+      "correcta": 2,
+      "explicacion": "Water es incontable, así que se pregunta con how much.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-36",
+      "bloque": "gramatica",
+      "q": "This is ___ book.",
+      "opciones": [
+        "me",
+        "my",
+        "mine",
+        "I"
+      ],
+      "correcta": 1,
+      "explicacion": "Delante de un sustantivo va el posesivo my.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-37",
+      "bloque": "gramatica",
+      "q": "The cat is ___ the table. (debajo de la mesa)",
+      "opciones": [
+        "on",
+        "under",
+        "between",
+        "behind"
+      ],
+      "correcta": 1,
+      "explicacion": "Under significa debajo de.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-38",
+      "bloque": "gramatica",
+      "q": "She is interested ___ music.",
+      "opciones": [
+        "on",
+        "at",
+        "in",
+        "for"
+      ],
+      "correcta": 2,
+      "explicacion": "Interested rige la preposición in.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-39",
+      "bloque": "gramatica",
+      "q": "Students ___ wear a uniform at this school. (obligación)",
+      "opciones": [
+        "must",
+        "may",
+        "might",
+        "would"
+      ],
+      "correcta": 0,
+      "explicacion": "Must expresa obligación.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-40",
+      "bloque": "gramatica",
+      "q": "He ___ when I arrived.",
+      "opciones": [
+        "read",
+        "reads",
+        "was reading",
+        "is read"
+      ],
+      "correcta": 2,
+      "explicacion": "Acción en curso en el pasado: was reading.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-41",
+      "bloque": "comprension",
+      "q": "Anna lives in London. She is a nurse and works in a hospital. Where does Anna work?",
+      "opciones": [
+        "In a school",
+        "In a hospital",
+        "In a shop",
+        "In an office"
+      ],
+      "correcta": 1,
+      "explicacion": "El texto dice que trabaja en un hospital.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-42",
+      "bloque": "comprension",
+      "q": "Tom has a dog called Rex. Rex is black and very friendly. What colour is Rex?",
+      "opciones": [
+        "Black",
+        "White",
+        "Brown",
+        "Grey"
+      ],
+      "correcta": 0,
+      "explicacion": "El texto dice que Rex es black, negro.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-43",
+      "bloque": "comprension",
+      "q": "Maria gets up at seven. She has breakfast and goes to school by bus. How does Maria go to school?",
+      "opciones": [
+        "By car",
+        "On foot",
+        "By bus",
+        "By train"
+      ],
+      "correcta": 2,
+      "explicacion": "El texto dice by bus, en autobús.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-44",
+      "bloque": "comprension",
+      "q": "It is raining today. Peter takes an umbrella and wears a coat. Why does Peter take an umbrella?",
+      "opciones": [
+        "Because it is sunny",
+        "Because it is raining",
+        "Because it is snowing",
+        "Because it is hot"
+      ],
+      "correcta": 1,
+      "explicacion": "Lleva paraguas porque está lloviendo.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-45",
+      "bloque": "comprension",
+      "q": "Sara bought apples and bananas at the market. She paid five euros. How much did Sara pay?",
+      "opciones": [
+        "Three euros",
+        "Four euros",
+        "Five euros",
+        "Six euros"
+      ],
+      "correcta": 2,
+      "explicacion": "Pagó five euros, cinco euros.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-46",
+      "bloque": "comprension",
+      "q": "John plays football on Saturdays. On Sundays he visits his grandparents. When does John play football?",
+      "opciones": [
+        "On Sundays",
+        "On Mondays",
+        "On Fridays",
+        "On Saturdays"
+      ],
+      "correcta": 3,
+      "explicacion": "Juega al fútbol los sábados.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-47",
+      "bloque": "comprension",
+      "q": "The library opens at nine and closes at eight. Students can borrow books there. What can students borrow?",
+      "opciones": [
+        "Books",
+        "Computers",
+        "Films",
+        "Games"
+      ],
+      "correcta": 0,
+      "explicacion": "Pueden tomar prestados libros.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-48",
+      "bloque": "comprension",
+      "q": "Lucy likes reading. Her favourite book is about animals. What is Lucy's favourite book about?",
+      "opciones": [
+        "Cars",
+        "Animals",
+        "Music",
+        "Sport"
+      ],
+      "correcta": 1,
+      "explicacion": "Su libro favorito trata de animales.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-49",
+      "bloque": "comprension",
+      "q": "David is fifteen years old. His sister Emma is twelve. Who is older?",
+      "opciones": [
+        "Emma",
+        "Both are the same age",
+        "David",
+        "Neither of them"
+      ],
+      "correcta": 2,
+      "explicacion": "David tiene 15 y Emma 12; David es mayor.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-50",
+      "bloque": "comprension",
+      "q": "The train to Valencia leaves at ten. It arrives at twelve. How long is the journey?",
+      "opciones": [
+        "One hour",
+        "Two hours",
+        "Three hours",
+        "Four hours"
+      ],
+      "correcta": 1,
+      "explicacion": "De las diez a las doce hay dos horas.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-51",
+      "bloque": "comprension",
+      "q": "Ana has maths on Monday and English on Tuesday. She loves English. Which subject does Ana love?",
+      "opciones": [
+        "Maths",
+        "History",
+        "Art",
+        "English"
+      ],
+      "correcta": 3,
+      "explicacion": "El texto dice que le encanta el inglés.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-52",
+      "bloque": "comprension",
+      "q": "Mark is ill. He has a fever and stays in bed. Why does Mark stay in bed?",
+      "opciones": [
+        "Because he is ill",
+        "Because it is a holiday",
+        "Because it is Sunday",
+        "Because it is raining"
+      ],
+      "correcta": 0,
+      "explicacion": "Se queda en cama porque está enfermo.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-53",
+      "bloque": "comprension",
+      "q": "The museum is next to the park. It is free for children. Who can enter free?",
+      "opciones": [
+        "Adults",
+        "Teachers",
+        "Children",
+        "Everyone"
+      ],
+      "correcta": 2,
+      "explicacion": "La entrada es gratis para los niños.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-54",
+      "bloque": "comprension",
+      "q": "Paul cooks pasta for dinner. He adds tomatoes and cheese. What does Paul cook?",
+      "opciones": [
+        "Pasta",
+        "Rice",
+        "Soup",
+        "Pizza"
+      ],
+      "correcta": 0,
+      "explicacion": "Paul cocina pasta.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-55",
+      "bloque": "comprension",
+      "q": "Elena travels to Italy in summer. She wants to visit Rome. Where does Elena want to visit?",
+      "opciones": [
+        "Paris",
+        "Rome",
+        "London",
+        "Berlin"
+      ],
+      "correcta": 1,
+      "explicacion": "Quiere visitar Rome, Roma.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-56",
+      "bloque": "comprension",
+      "q": "The shop sells shoes and bags. It opens at ten in the morning. What does the shop sell?",
+      "opciones": [
+        "Books and pens",
+        "Food and drinks",
+        "Shoes and bags",
+        "Toys and games"
+      ],
+      "correcta": 2,
+      "explicacion": "La tienda vende zapatos y bolsos.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-57",
+      "bloque": "comprension",
+      "q": "Sam wakes up late. He runs to the bus stop but misses the bus. What happens to Sam?",
+      "opciones": [
+        "He catches the bus",
+        "He misses the bus",
+        "He drives a car",
+        "He walks to school"
+      ],
+      "correcta": 1,
+      "explicacion": "Sam pierde el autobús.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-58",
+      "bloque": "comprension",
+      "q": "Winter is cold in the mountains. People ski there in January. What do people do in the mountains in January?",
+      "opciones": [
+        "They swim",
+        "They sunbathe",
+        "They ski",
+        "They camp"
+      ],
+      "correcta": 2,
+      "explicacion": "En enero la gente esquía.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-59",
+      "bloque": "comprension",
+      "q": "Laura has two brothers and one sister. They all live in the same house. How many brothers does Laura have?",
+      "opciones": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correcta": 1,
+      "explicacion": "Laura tiene two brothers, dos hermanos.",
+      "fuente": "Inglés nivel ESO"
+    },
+    {
+      "id": "eng-60",
+      "bloque": "comprension",
+      "q": "The film starts at six and finishes at eight. People buy their tickets at the cinema. Where do people buy their tickets?",
+      "opciones": [
+        "At the theatre",
+        "At the cinema",
+        "At home",
+        "At school"
+      ],
+      "correcta": 1,
+      "explicacion": "Compran las entradas en el cine.",
+      "fuente": "Inglés nivel ESO"
+    }
+  ]
+}
