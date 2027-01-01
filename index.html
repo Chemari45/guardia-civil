@@ -8,18 +8,29 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="app.css?v=4">
+<link rel="stylesheet" href="app.css?v=5">
 </head>
 <body>
 <header>
   <div class="cab">
-    <h1>🛡️ Guardia Civil</h1>
-    <button id="update-btn" class="update">🔄 Actualizar · v4</button>
+    <img class="escudo" src="icon.svg" alt="" aria-hidden="true">
+    <div class="titulo-app">
+      <h1>Guardia Civil</h1>
+      <div class="subtitulo-app">OPOSICIONES</div>
+    </div>
+    <div class="cab-nota" aria-hidden="true">✎</div>
   </div>
   <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 </header>
 <main id="main"><div class="card centro">Cargando preguntas…</div></main>
-<footer class="pie">Estudio para Laura · Los datos se guardan en este dispositivo</footer>
-<script src="app.js?v=4"></script>
+<footer class="pie">
+  <button id="update-btn" class="update-grande" type="button">
+    <span class="update-icono" aria-hidden="true">↻</span>
+    <span class="update-texto"><b>Actualizar · v5</b><small>Sincroniza tu progreso y nuevos temas</small></span>
+    <span class="update-destellos" aria-hidden="true">✦</span>
+  </button>
+  <div class="pie-nota">Estudio para Laura · Los datos se guardan en este dispositivo <span aria-hidden="true">♡</span></div>
+</footer>
+<script src="app.js?v=5"></script>
 </body>
 </html>

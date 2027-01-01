@@ -1,5 +1,5 @@
 'use strict';
-const VERSION=4;
+const VERSION=5;
 const P='gcLaura:';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -32,11 +32,22 @@ let PREG=[],LENG={ortografia:[],gramatica:[],ingles:[]};
 let progreso=leer('progreso',{});
 let ajustes=leer('ajustes',{letraGrande:false,fechaExamen:'',nombre:'Laura'});
 let seccion='hoy';
-const SECCIONES=[['hoy','📅 Hoy'],['temas','📚 Temas'],['psico','🧩 Psicotécnicos'],['simulacro','📝 Simulacro'],['pomodoro','🍅 Pomodoro'],['planilla','🗓️ Planilla'],['fisicas','🏃 Físicas'],['ia','🤖 IA'],['ajustes','⚙️ Ajustes']];
+const ICONOS={
+hoy:'<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/>',
+temas:'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2Z"/><path d="M12 6v14"/>',
+psico:'<path d="M9 4a3 3 0 0 0-3 3 3.5 3.5 0 0 0-2 3.2A3.5 3.5 0 0 0 6.5 14 3 3 0 0 0 9 20c1.8 0 3-1.2 3-3V7c0-1.7-1.3-3-3-3Z"/><path d="M15 4a3 3 0 0 1 3 3 3.5 3.5 0 0 1 2 3.2A3.5 3.5 0 0 1 17.5 14 3 3 0 0 1 15 20c-1.8 0-3-1.2-3-3"/>',
+simulacro:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0"/><path d="m9 14 2 2 4-4"/>',
+pomodoro:'<circle cx="12" cy="14" r="7"/><path d="M12 7c0-2 1-3 3-4M9 5c1 1 2 1.5 3 2 1-.5 2-1 3-2"/>',
+planilla:'<path d="M4 10h16M6 10v8M18 10v8M4 18h16M8 6h8"/>',
+fisicas:'<circle cx="15" cy="4.5" r="1.8"/><path d="m13 8-3 3 2 3-1 6M10 11l-4 2M12 14l3 2 1 4M13 8l3 2 3 1"/>',
+ia:'<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8Z"/>',
+ajustes:'<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/>'};
+const SECCIONES=[['hoy','Hoy'],['temas','Temas'],['psico','Psicotécnicos'],['simulacro','Simulacro'],['pomodoro','Pomodoro'],['planilla','Planilla'],['fisicas','Físicas'],['ia','IA'],['ajustes','Ajustes']];
 
 function aplicarAjustes(){document.documentElement.classList.toggle('letra-grande',!!ajustes.letraGrande)}
-function pintarTabs(){$('#tabs').innerHTML=SECCIONES.map(([id,n])=>`<button class="tab ${seccion===id?'on':''}" data-sec="${id}">${n}</button>`).join('');
-document.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{seccion=b.dataset.sec;pararRelojes();pintar()});}
+function pintarTabs(){$('#tabs').innerHTML=SECCIONES.map(([id,n])=>`<button class="tab ${seccion===id?'on':''}" data-sec="${id}" aria-label="${n}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS[id]}</svg><span>${n}</span></button>`).join('');
+document.querySelectorAll('[data-sec]').forEach(b=>b.onclick=()=>{seccion=b.dataset.sec;pararRelojes();pintar()});
+const activa=document.querySelector('.tab.on');if(activa)activa.scrollIntoView({block:'nearest',inline:'center'});}
 function pintar(){pintarTabs();({hoy:vistaHoy,temas:vistaTemas,psico:vistaPsico,simulacro:vistaSimulacro,pomodoro:vistaPomodoro,planilla:vistaPlanilla,fisicas:vistaFisicas,ia:vistaIA,ajustes:vistaAjustes}[seccion]||vistaHoy)();
 window.scrollTo(0,0)}
 
@@ -58,35 +69,100 @@ function registrar(q,ok){const p=progreso[q.id]||{veces:0,aciertos:0,caja:0,fav:
 p.veces++;if(ok){p.aciertos++;p.caja=Math.min(INTERVALOS.length-1,(p.caja||0)+1)}else p.caja=0;
 p.ultimo=ok;p.vence=sumaDias(hoyISO(),INTERVALOS[p.caja]);progreso[q.id]=p;guardar('progreso',progreso);marcarDia()}
 
+
+/* Frases de ánimo del cuaderno: misma todo el día, distinta mañana */
+const FRASES_CORTAS=['¡a por ello!','¡tú puedes!','¡vamos, Laura!','¡hoy es tu día!','¡sin prisa, sin pausa!','¡a por todas!','¡confía en ti!','¡paso a paso!','¡dale, que sí!','¡con calma y a ello!','¡hoy sumas!','¡a por tu plaza!','¡que nada te pare!','¡enfócate y a ello!','¡lo estás haciendo bien!','¡una página más!','¡venga, valiente!','¡tu esfuerzo cuenta!','¡hoy también avanzas!','¡a por ese aprobado!','¡respira y sigue!','¡cada test suma!','¡orgullosa de ti!','¡sí se puede!'];
+const FRASES_NOTITA=['Pequeños pasos cada día también cuentan','Lo que hoy repasas, mañana lo recuerdas','No hace falta correr: hace falta seguir','Cada pregunta hecha es un paso menos','Tu plaza se construye día a día','Descansar también es estudiar','Lo difícil de hoy será lo fácil de mañana','Constancia gana a intensidad','Un tema flojo hoy, un punto ganado mañana','Confía en el proceso, Laura','Hoy un poquito, mañana otro poquito','Los fallos de hoy son los aciertos del examen','Tu yo del futuro te lo va a agradecer','Sin compararte con nadie: a tu ritmo','Cada día que abres la app, ya has ganado algo','La calma también se entrena','Pequeños repasos, grandes recuerdos','No es suerte: es todo lo que llevas hecho','Hoy toca cuidarte y seguir','Una sesión más cerca de tu objetivo','Lo importante no es hacerlo perfecto, es hacerlo','Tu esfuerzo de hoy se nota mañana','Sigue, que vas por buen camino','Cada bloque cuenta, aunque sea cortito'];
+function fraseDelDia(lista,desfase){const d=new Date(hoyISO()+'T12:00:00');
+const dia=Math.floor(d.getTime()/864e5);
+return lista[((dia*(desfase?7:1)+(desfase||0))%lista.length+lista.length)%lista.length]}
+
 /* ---------- HOY ---------- */
+let sesionMin=30;
+function mejorRacha(){const dias=[...new Set(leer('diasEstudio',[]))].sort();let mejor=0,actual=0,prev=null;
+dias.forEach(d=>{actual=(prev&&sumaDias(prev,1)===d)?actual+1:1;mejor=Math.max(mejor,actual);prev=d});return mejor}
 function vistaHoy(){
 const venc=vencidas(),fallos=fallosPendientes();
+const flojos=TEMAS.filter(t=>t[0]<=23).map(t=>({n:t[0],...statsTema(t[0])})).filter(x=>x.pct!==null).sort((a,b)=>a.pct-b.pct).slice(0,3);
+const sims=leer('simulacros',[]);
+const hoy=new Date();const fechaTxt=hoy.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+const guardado=leer('bloquesHoy',{fecha:'',hechos:[]});
+const hechos=(guardado.fecha===hoyISO()&&Array.isArray(guardado.hechos))?guardado.hechos:[false,false,false];
+const nHechos=hechos.filter(Boolean).length,quedan=3-nHechos;
+const reparto={15:[5,5,5],30:[15,10,5],60:[25,20,15]}[sesionMin];
+const temaTest=flojos.length?flojos[0].n:null;
+const bloques=[
+{txt:'Repaso: '+(venc.length||fallos.length?(venc.length+' repasos y '+fallos.length+' fallos'):'fallos y repasos que tocan'),min:reparto[0],etiq:'Repaso'},
+{txt:'Test: '+(temaTest?nombreTema(temaTest):'preguntas nuevas de temas'),min:reparto[1],etiq:temaTest?'Tema '+temaTest:'Test'},
+{txt:'Psicotécnicos: series',min:reparto[2],etiq:'Práctica'}];
+const diasEstudio=leer('diasEstudio',[]);
+const lunes=lunesDe(hoyISO());
+const semana=['L','M','X','J','V','S','D'].map((letra,i)=>{const f=sumaDias(lunes,i);
+return{letra,hecho:diasEstudio.includes(f),esHoy:f===hoyISO()}});
+const r=racha(),mejor=mejorRacha();
+const pomosHoy=leer('pomodoros',[]).filter(x=>x.fecha===hoyISO()).length;
 let cuenta='';
 if(ajustes.fechaExamen){const dias=Math.round((new Date(ajustes.fechaExamen+'T12:00')-new Date(hoyISO()+'T12:00'))/864e5);
-cuenta=dias>=0?`<div class="kpi"><b>${dias}</b><span>días para el examen (${fmtFecha(ajustes.fechaExamen)})</span></div>`:''}
-const flojos=TEMAS.filter(t=>t[0]<=23).map(t=>({n:t[0],...statsTema(t[0])})).filter(s=>s.pct!==null).sort((a,b)=>a.pct-b.pct).slice(0,5);
-const sims=leer('simulacros',[]);
+if(dias>=0)cuenta=`<p class="cuenta-examen">✎ quedan <mark>${dias} días</mark> para el examen (${fmtFecha(ajustes.fechaExamen)})</p>`}
+const notaNum=s=>{const m=String(s.nota).match(/[\d.,]+/);return m?parseFloat(m[0].replace(',','.')):null};
+const ultimos=sims.slice(-3).reverse();
 $('#main').innerHTML=`
-<div class="card"><h2>Hola, ${esc(ajustes.nombre||'Laura')} 👋</h2>
-<p class="hint">Elige cuánto tiempo tienes y te monto la sesión: primero repasos que tocan, luego fallos y después preguntas nuevas.</p>
-<div class="kpis">
-<div class="kpi"><b>${venc.length}</b><span>repasos que tocan hoy</span></div>
-<div class="kpi"><b>${fallos.length}</b><span>fallos por repasar</span></div>
-<div class="kpi"><b>${racha()} 🔥</b><span>días seguidos estudiando</span></div>
-<div class="kpi"><b>${leer('pomodoros',[]).filter(x=>x.fecha===hoyISO()).length} 🍅</b><span>sesiones Pomodoro hoy</span></div>${cuenta}
+<section class="hero-hoy">
+<div class="hero-fila"><h2 class="hola">Hola, <span class="subrayado">${esc(ajustes.nombre||'Laura')}</span> <span class="corazon" aria-hidden="true">♡</span></h2>
+<div class="a-por-ello"><span class="flecha" aria-hidden="true">↪</span> ${esc(fraseDelDia(FRASES_CORTAS,0))}</div></div>
+<div class="hero-fecha"><span class="fecha-mano">${esc(fechaTxt)}</span> <span class="cal-icono" aria-hidden="true">▦</span><span class="estrellita" aria-hidden="true">☆</span></div>
+<p class="quedan">Hoy te quedan <mark>${quedan} bloque${quedan===1?'':'s'}</mark> para cumplir tu plan.</p>
+${cuenta}
+</section>
+<div class="card sesion-card"><span class="clip" aria-hidden="true"></span><span class="cinta" aria-hidden="true"></span>
+<div class="card-cab"><h2><span class="tick-circulo" aria-hidden="true">✓</span> Sesión de hoy</h2><span class="nota-mano">elige tu tiempo ⤴</span></div>
+<div class="tiempos">${[15,30,60].map(m=>`<button class="tiempo ${sesionMin===m?'on':''}" data-min="${m}"><span aria-hidden="true">◷</span> ${m} min</button>`).join('')}</div>
+<div class="bloques">${bloques.map((b,i)=>`<label class="bloque-fila ${hechos[i]?'hecho':''}"><input type="checkbox" data-bloque="${i}" ${hechos[i]?'checked':''}>
+<span class="bloque-txt">${esc(b.txt)}</span><span class="bloque-min">${b.min} min</span><span class="etiqueta">${esc(b.etiq)}</span></label>`).join('')}</div>
+<div class="sesion-pie">
+<div class="anillo-bloques" style="--pct:${Math.round(nHechos/3*100)}"><span>${nHechos}/3</span></div>
+<div class="bloques-txt"><b>Bloques completados</b><br>${sesionMin} min te acercan a tu objetivo de hoy <span aria-hidden="true">♡</span><span class="avion" aria-hidden="true">✈</span></div>
+<button class="empezar" id="empezar-sesion">Empezar sesión <span aria-hidden="true">▷</span></button>
+</div></div>
+<div class="racha-fila">
+<div class="card racha-card"><span class="clip clip-izq" aria-hidden="true"></span>
+<div class="racha-cab"><span class="llama" aria-hidden="true">🔥</span><div><div class="racha-titulo">Racha</div>
+<div class="racha-dias"><b>${r}</b> día${r===1?'':'s'}</div></div></div>
+<p class="racha-sub">${r?'¡Sigue así!':'Hoy puede ser el día 1.'}${mejor?` Tu mejor racha: ${mejor} días`:''}${pomosHoy?` · ${pomosHoy} 🍅 hoy`:''}</p>
+<div class="semana">${semana.map(d=>`<div class="dia-sem ${d.esHoy?'hoy':''}"><span class="marca-dia ${d.hecho?'hecho':''}">${d.hecho?'✓':(d.esHoy?'🔥':'')}</span><small>${d.letra}</small></div>`).join('')}</div>
 </div>
-<div class="fila">
-<button class="chip" data-min="15">15 minutos</button>
-<button class="chip" data-min="30">30 minutos</button>
-<button class="chip" data-min="60">60 minutos</button>
+<aside class="notita"><span class="cinta-notita" aria-hidden="true"></span>
+<p>${esc(fraseDelDia(FRASES_NOTITA,11))} <span class="estrellita" aria-hidden="true">☆</span></p>
+<div class="notita-firma" aria-hidden="true">〰 ♡</div></aside>
 </div>
-<p class="hint">15 min ≈ 15 preguntas · 30 min ≈ 30 · 60 min ≈ 50 con calma.</p></div>
-<div class="card"><h2>📊 Dónde se te van los puntos</h2>
-${flojos.length?`<table><tr><th>Tema</th><th class="num">Acierto</th></tr>${flojos.map(s=>`<tr><td>${s.n}. ${esc(nombreTema(s.n))}</td><td class="num">${s.pct} %</td></tr>`).join('')}</table>
-<p class="hint">Empieza por el primero de la lista: es donde más puntos recuperas.</p>`:'<p class="hint">Todavía no hay datos. Haz un test en Temas y aquí verás tus temas más flojos.</p>'}
-${sims.length?`<h3>Últimos simulacros</h3><table><tr><th>Fecha</th><th>Tipo</th><th class="num">Nota</th></tr>${sims.slice(-5).reverse().map(s=>`<tr><td>${fmtFecha(s.fecha)}</td><td>${esc(s.tipo)}</td><td class="num">${esc(s.nota)}</td></tr>`).join('')}</table>`:''}
+<div class="card flojos-card"><span class="clip clip-izq" aria-hidden="true"></span>
+<div class="card-cab"><h2><span class="diana" aria-hidden="true">◎</span> Temas flojos</h2><button class="ver-todos" id="ver-temas">Ver todos ›</button></div>
+${flojos.length?flojos.map((x,i)=>`<button class="flojo" data-flojo="${x.n}">
+<span class="pastilla p${i}">${String(x.n).padStart(2,'0')}</span>
+<span class="flojo-nombre">${esc(nombreTema(x.n))}</span>
+<span class="etiqueta">${x.pct<55?'Repasar':'Reforzar'}</span>
+<span class="flojo-pct">${x.pct}%</span>
+<span class="flojo-barra"><i class="${x.pct<55?'roja':x.pct<70?'ambar':'verde'}" style="width:${x.pct}%"></i></span></button>`).join('')
++'<p class="nota-mano derecha">↪ dale un repaso hoy →</p>'
+:'<p class="hint">Todavía no hay datos. Haz un test en Temas y aquí verás tus temas más flojos.</p><p class="nota-mano derecha">↪ a por el primer test →</p>'}
+</div>
+<div class="card sims-card"><span class="clip" aria-hidden="true"></span>
+<div class="card-cab"><h2><span class="barritas" aria-hidden="true">▥</span> Últimos simulacros</h2><button class="ver-todos" id="ver-sims">Ver historial ›</button></div>
+${ultimos.length?ultimos.map((sim,i)=>{const idx=sims.length-1-i;const prev=idx>0?sims[idx-1]:null;
+const n=notaNum(sim),np=prev?notaNum(prev):null;const dif=(n!==null&&np!==null)?Math.round((n-np)*10)/10:null;
+return`<div class="sim-fila"><span class="sim-icono" aria-hidden="true">▤</span>
+<span class="sim-txt"><b>${esc(sim.tipo)}</b><small>${fmtFecha(sim.fecha)}</small></span>
+<span class="sim-nota">${esc(sim.nota)}</span>
+${dif!==null&&dif!==0?`<span class="sim-dif ${dif>0?'sube':'baja'}">${dif>0?'↑ +':'↓ '}${dif}</span>`:''}</div>`}).join('')
+:'<p class="hint">Aún no has hecho ningún simulacro. El primero te espera en la pestaña Simulacro.</p>'}
 </div>`;
-document.querySelectorAll('[data-min]').forEach(b=>b.onclick=()=>sesionHoy(+b.dataset.min));
+document.querySelectorAll('[data-min]').forEach(b=>b.onclick=()=>{sesionMin=+b.dataset.min;vistaHoy()});
+document.querySelectorAll('[data-bloque]').forEach(c=>c.onchange=()=>{const h=[...hechos];h[+c.dataset.bloque]=c.checked;
+guardar('bloquesHoy',{fecha:hoyISO(),hechos:h});if(c.checked)marcarDia();vistaHoy()});
+$('#empezar-sesion').onclick=()=>sesionHoy(sesionMin);
+$('#ver-temas').onclick=()=>{seccion='temas';pararRelojes();pintar()};
+$('#ver-sims').onclick=()=>{seccion='simulacro';pararRelojes();pintar()};
+document.querySelectorAll('[data-flojo]').forEach(b=>b.onclick=()=>vistaTema(+b.dataset.flojo));
 }
 function sesionHoy(min){const n=min===15?15:min===30?30:50;
 let lista=[...mezcla(vencidas()),...mezcla(fallosPendientes())];
